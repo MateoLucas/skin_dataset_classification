@@ -254,7 +254,7 @@ Experimentos en `scripts/run_ablations.py` (3 semillas por configuración, datas
 
 ¿Qué efecto tuvo `BatchNorm` en la estabilidad y velocidad del entrenamiento?
 
-Aceleró mucho la convergencia. Sin augmentation, la loss de train bajó de 1.0 en la **2ª época** con BN, contra la 7ª sin regularizar y la 14ª con solo Dropout (con augmentation `geo_color`: épocas 17, 26 y 38). El mejor epoch de validación llegó antes (21 contra 32 sin regularizar) y con BN+Dropout la val acc tras 5 épocas fue 59%, contra 45% con solo Dropout. En estabilidad: en las ablaciones (AdamW, LR 1e-3) no hubo NaNs con ni sin BN, pero en la búsqueda de HP los trials que divergieron a NaN en las primeras épocas fueron con SGD a LR alto (≈0.04) y **sin** BN (trials 0 y 3). BN mantiene acotada la escala de las activaciones capa a capa, lo que permite LRs más altos sin que la loss explote.
+Aceleró mucho la convergencia. Sin augmentation, la loss de train bajó de 1.0 en la **2ª época** con BN, contra la 7ª sin regularizar y la 14ª con solo Dropout (con augmentation `geo_color`: épocas 17, 26 y 38). El mejor epoch de validación llegó antes (22 contra 33 sin regularizar) y con BN+Dropout la val acc tras 5 épocas fue 59%, contra 45% con solo Dropout. En estabilidad: en las ablaciones (AdamW, LR 1e-3) no hubo NaNs con ni sin BN, pero en la búsqueda de HP los trials que divergieron a NaN en las primeras épocas fueron con SGD a LR alto (≈0.04) y **sin** BN (trials 0 y 3). BN mantiene acotada la escala de las activaciones capa a capa, lo que permite LRs más altos sin que la loss explote.
 
 ¿Cambió la performance de validación al combinar `BatchNorm` con `Dropout`?
 
