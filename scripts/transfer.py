@@ -7,6 +7,8 @@ cabeza aleatoria):
      (`backbone_lr_mult`=0.1) y warmup + coseno.
 Se compara además "feature extraction" (backbone congelado todo el entrenamiento).
 
+Augmentation: "flips" (la mejor en las ablaciones; el jitter de color empeoraba).
+
 Modelos:
   - alexnet (torchvision): la MISMA topología que la red entrenada desde cero,
     para aislar el efecto del preentrenamiento.
@@ -23,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cnn_lib import ROOT, cache_size_for, get_data, train  # noqa: E402
 
 EXPERIMENT = "transfer"
-BASE = dict(img_size=224, aug="geo_color", optimizer="adamw", lr=1e-3, weight_decay=1e-4,
+BASE = dict(img_size=224, aug="flips", optimizer="adamw", lr=1e-3, weight_decay=1e-4,
             batch_size=32, epochs=30, patience=10, freeze_epochs=3, backbone_lr_mult=0.1,
             dropout=0.3, label_smoothing=0.1)
 

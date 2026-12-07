@@ -319,7 +319,10 @@ class Logger:
             self.mlflow.end_run()
         row = dict(run=self.run_name, **self.cfg, **summary)
         f = self.dir / "runs.csv"
-        pd.DataFrame([row]).to_csv(f, mode="a", header=not f.exists(), index=False)
+        new = pd.DataFrame([row])
+        if f.exists():  # se re-escribe completo: si cambian las columnas no se desalinean
+            new = pd.concat([pd.read_csv(f), new], ignore_index=True)
+        new.to_csv(f, index=False)
         h = self.dir / "history.csv"
         pd.DataFrame(self.history).to_csv(h, mode="a", header=not h.exists(), index=False)
 
