@@ -34,7 +34,7 @@ RUNS = [
     ("alexnet_finetune", dict(pretrained_arch="alexnet", dropout=0.5, lr=5e-4), [0, 1, 2]),
     ("resnet18_featextract", dict(pretrained_arch="resnet18", freeze_epochs=30), [0]),
     ("resnet18_finetune", dict(pretrained_arch="resnet18"), [0, 1, 2]),
-    ("resnet50_finetune", dict(pretrained_arch="resnet50"), [0]),
+    ("resnet50_finetune", dict(pretrained_arch="resnet50"), [0, 1, 2]),
 ]
 
 
