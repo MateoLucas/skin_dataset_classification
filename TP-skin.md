@@ -18,7 +18,7 @@ También podría verse desde otro ángulo. Si la matriz de pesos tiene tamaño f
 
 
 
-Porque es una librería muy optimizada con C++, lo que lo hace más rápida.
+Porque es una librería muy optimizada: la mayoría de las transformaciones corren sobre OpenCV/NumPy (código C/C++), por lo que suele ser más rápida que `torchvision.transforms` (que trabaja sobre PIL/tensores). Además tiene muchas más transformaciones (ColorJitter, CoarseDropout, ElasticTransform, etc.), cada una con su probabilidad `p` y combinables con `Compose`/`OneOf`, y aplica la misma transformación geométrica de forma consistente a la imagen y a sus máscaras, bounding boxes o keypoints (clave en segmentación y detección).
 
 
 
@@ -98,7 +98,7 @@ se usó ReLU=max(0,x) para que si el valor de la neurona es negativo (insisundo 
 
 ¿Qué pasaría si no usamos `model.eval()` durante la validación?
 
-&nbsp;Dropout apaga neuronas al azar durante el entrenamiento para generar un modelo más robusto. Si no usamos model.eval() Dropout seguirá apagando neuronas en el momento en el que queremos evaluar al modelo, poniendole un palo cuando queremos asesorar su capacidad, y no sólo en su entrenamiento. Además, hace que BatchNorm deje de calcular estadísticas de solamente las imágenes de validación, y no del promedio histórico.
+&nbsp;Dropout apaga neuronas al azar durante el entrenamiento para generar un modelo más robusto. Si no usamos model.eval() Dropout seguirá apagando neuronas en el momento en el que queremos evaluar al modelo, poniendole un palo cuando queremos asesorar su capacidad, y no sólo en su entrenamiento. Además, en modo train BatchNorm normaliza con la media y varianza **del batch actual** (en vez de usar las estadísticas acumuladas durante el entrenamiento, running mean/var) y encima actualiza esas estadísticas con datos de validación: la predicción de una imagen pasa a depender de las otras imágenes del batch.
 
 
 
@@ -127,6 +127,16 @@ El F1-Score balancea estas dos métricas.
 &nbsp;La matríz de confusión nos deja ver con que accuracy la red detecta cada enfermedad puntual, cuál enfermedad se confunde más con cual, y si hay alguna en particular que tenga problemas.
 
 
+
+
+
+En el reporte de clasificación, ¿qué representan `precision`, `recall` y `f1-score`?
+
+Se calculan **por clase**, mirando esa clase contra todas las demás:
+- **precision** = TP / (TP + FP): de las imágenes que el modelo predijo como esa clase, qué fracción realmente lo era. Mide las falsas alarmas.
+- **recall** (sensibilidad) = TP / (TP + FN): de las imágenes que realmente son de esa clase, qué fracción encontró. Mide los casos que se le escapan; en melanoma es la métrica crítica.
+- **f1-score** = 2·P·R / (P + R): media armónica, solo es alta si ambas lo son.
+- **support** es la cantidad de ejemplos reales de la clase. *macro avg* promedia las clases por igual (no la afecta el desbalance) y *weighted avg* pondera por support. En multiclase, la accuracy coincide con el recall micro-promediado.
 
 
 
@@ -186,7 +196,7 @@ Se guardan los archivos de desempeño en carpetas separadas para poder graficar 
 
 ¿Cómo podríamos adaptar este pipeline para imágenes en escala de grises?
 
-Mirando solamente uno de los 3 canales. Por ejemplo el Red. 
+Convirtiendo cada imagen a un solo canal de luminancia (`Image.open(p).convert("L")` o `A.ToGray`), normalizando con la media/desvío de ese canal y cambiando la entrada de la red a 1 canal: `input_size = H*W*1` en la MLP, o `in_channels=1` en la primera `Conv2d` de una CNN. Si se quiere reusar un modelo preentrenado en RGB, se puede replicar el canal gris 3 veces. (Tomar solo el canal rojo no es equivalente: descarta verde y azul en vez de combinarlos.) 
 
 
 
@@ -220,7 +230,7 @@ Es una capa que normaliza las salidas de la capa anterior dentro de cada "mini" 
 
 
 
-¿Can `BatchNorm` actuar como regularizador? ¿Por qué?
+¿Puede `BatchNorm` actuar como regularizador? ¿Por qué?
 
 Sí, actúa como un regularizador suave. Dado que calcula la media y la varianza basándose únicamente en el lote actual (el cual es una muestra aleatoria del dataset), introduce un pequeño ruido estadístico en las activaciones de las neuronas. Este ruido constante previene que la red se ajuste demasiado al ruido de los datos, produciendo un efecto similar al del Dropout.
 
@@ -235,6 +245,28 @@ Sí, actúa como un regularizador suave. Dado que calcula la media y la varianza
 ¿Cómo ayuda la regularización a mejorar la generalización del modelo?
 
 &nbsp;Al imponer restricciones (borrando neuronas con Dropout, achicando pesos con L2 o distorsionando datos con Data Augmentation), le prohíbe al modelo aprender los detalles irrelevantes de las imágenes de entrenamiento. La red se ve obligada a aprender solo los patrones más genéricos.
+
+
+
+**7b. Regularización (Respuestas Prácticas, con la CNN AlexNet del TP)**
+
+Experimentos en `scripts/run_ablations.py` (3 semillas por configuración, dataset sin duplicados) y en la búsqueda de HP; análisis en `5_CNN_AlexNet.ipynb`.
+
+¿Qué efecto tuvo `BatchNorm` en la estabilidad y velocidad del entrenamiento?
+
+Aceleró mucho la convergencia. Sin augmentation, la loss de train bajó de 1.0 en la **2ª época** con BN, contra la 7ª sin regularizar y la 14ª con solo Dropout (con augmentation `geo_color`: épocas 17, 26 y 38). El mejor epoch de validación llegó antes (21 contra 32 sin regularizar) y con BN+Dropout la val acc tras 5 épocas fue 59%, contra 45% con solo Dropout. En estabilidad: en las ablaciones (AdamW, LR 1e-3) no hubo NaNs con ni sin BN, pero en la búsqueda de HP los trials que divergieron a NaN en las primeras épocas fueron con SGD a LR alto (≈0.04) y **sin** BN (trials 0 y 3). BN mantiene acotada la escala de las activaciones capa a capa, lo que permite LRs más altos sin que la loss explote.
+
+¿Cambió la performance de validación al combinar `BatchNorm` con `Dropout`?
+
+Poco. Val acc (media de 3 semillas) sin augmentation: sin nada 69.4%, Dropout 69.4%, BN 70.2%, BN+Dropout 71.1%. Con augmentation `geo_color`: 70.5 / 69.7 / 72.5 / 71.3%. En test, BN+Dropout fue la mejor variante con augmentation (67.2% contra 60.6% sin regularizar). La combinación ayuda, pero el efecto es del orden del ruido de un val de 121 imágenes (±1–2 pp entre semillas).
+
+¿Qué combinación de regularizadores dio mejores resultados en tus pruebas?
+
+BN + Dropout (0.25–0.5 en las capas FC) + augmentation **suave** (solo flips horizontales/verticales y rotaciones de 90°): 76.0 ± 1.7% de val y 72.5 ± 1.7% de test (3 semillas), la mejor de las ablaciones. El regularizador que más pesó fue la augmentation, pero no "cuanta más mejor": agregar jitter de color empeoró el test (las clases se distinguen en parte por el color) y la variante `heavy` (blur, ruido, CoarseDropout) llevó a underfitting (64.5% de train acc). Con BN y `geo_color`, Dropout 0.25 (73.6%) funcionó algo mejor que 0.5 (71.3%) y 0.7 (72.2%): con augmentation y BN no hace falta tanto Dropout.
+
+¿Notaste cambios en la loss de entrenamiento al usar `BatchNorm`?
+
+Sí: arranca más baja (1.8 contra 2.6 en la primera época) y cae mucho más rápido. Sin augmentation llega casi a 0 en pocas épocas (la red memoriza más rápido: 97% de train acc en el mejor epoch). Con Dropout, en cambio, la loss de train queda **por encima** de la de val durante las primeras épocas, porque el Dropout solo está activo en train.
 
 
 
@@ -282,3 +314,19 @@ Solo necesitan iniciaiación las capas entrenables internas como matrices de pes
 
 Inicializar los pesos es necesario para que el sistema tenga un punto de partida que optimizar. Inicializar los sesgos con un valor distinto de cero es innecesario, porque inicializar los pesos es suficiente, e incluso podrían causar saturación.
 
+
+**8b. Inicialización de Parámetros (Respuestas Prácticas, con la CNN AlexNet del TP)**
+
+Se compararon He/Kaiming normal (default del TP), Xavier uniforme, uniforme U(−0.05, 0.05) y el default de PyTorch (Kaiming uniforme con a=√5), **sin BatchNorm** (BN re-normaliza cada capa y taparía el efecto), con Dropout 0.5 y augmentation `geo_color`, 3 semillas cada una. Los histogramas de pesos quedaron en TensorBoard (`runs/ablations/D_init_*`).
+
+¿Qué diferencias notaste en la convergencia del modelo según la inicialización?
+
+He/Kaiming arrancó con la loss más alta (4.2, contra ≈ ln 9 = 2.2 de las demás) pero fue la que aprendió más rápido al principio (41% de val acc tras 6 épocas). Xavier y el default de PyTorch (varianza 6× menor que He) arrancaron con loss ≈ 2.2 pero aprendieron más lento (25–27% tras 6 épocas): con ReLU la señal se va achicando capa a capa. La uniforme quedó en el medio (37%), porque en esta red su escala (σ ≈ 0.029) es parecida a la de He para la mayoría de las capas.
+
+¿Alguna inicialización provocó inestabilidad (pérdida muy alta o NaNs)?
+
+NaNs no, con ninguna inicialización (son 8 capas y AdamW adapta el paso de cada parámetro). Pérdida muy alta sí: He + Dropout sin BN empieza en 4.2, porque en train el Dropout escala las activaciones ×2 y los logits iniciales quedan grandes (predicciones al azar pero muy confiadas). Donde sí aparecieron NaNs fue en la búsqueda de HP: con SGD a LR ≈ 0.04 y sin BN la loss explotó en las primeras épocas (trials 0 y 3). Ahí el problema no es solo la inicialización sino la combinación de init + LR alto sin normalización: un paso grande con activaciones sin acotar hace crecer los pesos y la loss pasa a `inf`/`NaN`. El loop de entrenamiento corta el run apenas la loss deja de ser finita.
+
+¿Qué impacto tiene la inicialización sobre las métricas de validación?
+
+Chico comparado con la augmentation: entre 67.2% (default de PyTorch) y 73.3% (uniforme) de val, y entre 59% y 65% de test, con desvíos de 1–2 pp. En una red poco profunda la inicialización influye más en la velocidad del arranque que en el resultado final; en redes más profundas, o con SGD sin BN, la diferencia sería mayor.
