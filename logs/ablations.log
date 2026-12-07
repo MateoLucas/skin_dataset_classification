@@ -1,0 +1,8 @@
+2026/12/07 14:25:24 INFO mlflow.tracking.fluent: Experiment with name 'ablations' does not exist. Creating a new experiment.
+A_plain_none_s0                  val= 66.9 test= 64.5 train=100.0 ep= 31 (0.8 min)
+A_plain_none_s1                  val= 70.2 test= 71.1 train= 99.8 ep= 30 (0.8 min)
+A_plain_none_s2                  val= 71.1 test= 71.9 train=100.0 ep= 36 (0.8 min)
+A_dropout_none_s0                val= 71.1 test= 67.8 train= 95.0 ep= 34 (0.8 min)
+A_dropout_none_s1                val= 70.2 test= 66.9 train= 81.9 ep= 28 (0.7 min)
+A_dropout_none_s2                val= 66.9 test= 64.5 train= 87.8 ep= 30 (0.7 min)
+A_bn_none_s0                     val= 69.4 test= 62.0 train= 91.1 ep= 11 (0.5 min)
