@@ -46,3 +46,4 @@ bash scripts/run_all.sh
 - `runs/`: logs de TensorBoard (escalares, HParams e histogramas de pesos). Para verlos: `tensorboard --logdir runs`.
 - `mlruns/`: lo mismo en MLflow (`mlflow ui`). No se sube al repo porque guarda rutas absolutas; se regenera al correr los scripts.
 - `logs/*.log`: salida de consola de cada etapa.
+- Los pesos entrenados (`models/`) no se suben por tamaño (≈ 1.4 GB); se regeneran con los scripts.

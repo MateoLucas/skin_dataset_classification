@@ -73,7 +73,7 @@ def evaluate_group(paths, name):
         name=name,
         per_seed=rows,
         mean_test_acc=float(np.mean([r["test_acc"] for r in rows])),
-        std_test_acc=float(np.std([r["test_acc"] for r in rows])),
+        std_test_acc=float(np.std([r["test_acc"] for r in rows], ddof=1)),  # desvío muestral, como pandas
         mean_test_acc_tta=float(np.mean([r["test_acc_tta"] for r in rows])),
         ensemble_test_acc=100 * (ens.argmax(1) == y).float().mean().item(),
         ensemble_tta_test_acc=100 * (ens_tta.argmax(1) == y).float().mean().item(),

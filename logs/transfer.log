@@ -225,3 +225,54 @@
 [resnet50_finetune_s0] ep  28 train 0.524/ 99.7  val 0.828/ 86.8  best 87.6@20    535s
 [resnet50_finetune_s0] ep  29 train 0.525/100.0  val 0.831/ 86.8  best 87.6@20    556s
 ==> resnet50_finetune_s0         val= 87.6 test= 83.5 train= 99.7 ep= 20 (9.3 min)
+[resnet50_finetune_s1] ep   0 train 2.164/ 14.1  val 2.115/ 22.3  best 22.3@0     11s
+[resnet50_finetune_s1] ep   1 train 1.998/ 34.9  val 1.894/ 53.7  best 53.7@1     20s
+[resnet50_finetune_s1] ep   2 train 1.749/ 57.8  val 1.642/ 67.8  best 67.8@2     29s
+[resnet50_finetune_s1] ep   3 train 1.302/ 72.6  val 1.140/ 76.0  best 76.0@3     50s
+[resnet50_finetune_s1] ep   4 train 0.922/ 84.0  val 1.012/ 80.2  best 80.2@4     71s
+[resnet50_finetune_s1] ep   5 train 0.790/ 89.4  val 1.015/ 76.0  best 80.2@4     92s
+[resnet50_finetune_s1] ep   6 train 0.743/ 89.4  val 0.940/ 83.5  best 83.5@6    112s
+[resnet50_finetune_s1] ep   7 train 0.676/ 93.6  val 0.955/ 83.5  best 83.5@6    133s
+[resnet50_finetune_s1] ep   8 train 0.641/ 96.0  val 0.919/ 86.8  best 86.8@8    152s
+[resnet50_finetune_s1] ep   9 train 0.613/ 97.0  val 0.914/ 85.1  best 86.8@8    171s
+[resnet50_finetune_s1] ep  10 train 0.588/ 98.1  val 0.935/ 82.6  best 86.8@8    191s
+[resnet50_finetune_s1] ep  11 train 0.579/ 97.9  val 0.930/ 81.8  best 86.8@8    212s
+[resnet50_finetune_s1] ep  12 train 0.571/ 98.6  val 0.901/ 86.0  best 86.8@8    232s
+[resnet50_finetune_s1] ep  13 train 0.565/ 98.6  val 0.886/ 86.0  best 86.8@8    251s
+[resnet50_finetune_s1] ep  14 train 0.561/ 98.6  val 0.911/ 81.0  best 86.8@8    270s
+[resnet50_finetune_s1] ep  15 train 0.556/ 99.1  val 0.887/ 82.6  best 86.8@8    290s
+[resnet50_finetune_s1] ep  16 train 0.540/ 99.5  val 0.892/ 83.5  best 86.8@8    310s
+[resnet50_finetune_s1] ep  17 train 0.535/ 99.8  val 0.869/ 86.0  best 86.8@8    330s
+[resnet50_finetune_s1] ep  18 train 0.535/100.0  val 0.883/ 85.1  best 86.8@8    349s
+==> resnet50_finetune_s1         val= 86.8 test= 79.3 train= 96.0 ep=  8 (5.8 min)
+[resnet50_finetune_s2] ep   0 train 2.190/ 13.2  val 2.131/ 19.8  best 19.8@0      6s
+[resnet50_finetune_s2] ep   1 train 2.023/ 28.6  val 1.897/ 52.9  best 52.9@1     13s
+[resnet50_finetune_s2] ep   2 train 1.749/ 57.3  val 1.636/ 66.9  best 66.9@2     19s
+[resnet50_finetune_s2] ep   3 train 1.335/ 70.8  val 1.109/ 76.0  best 76.0@3     38s
+[resnet50_finetune_s2] ep   4 train 0.926/ 82.3  val 0.998/ 78.5  best 78.5@4     58s
+[resnet50_finetune_s2] ep   5 train 0.791/ 87.8  val 0.961/ 81.0  best 81.0@5     79s
+[resnet50_finetune_s2] ep   6 train 0.726/ 92.0  val 0.961/ 82.6  best 82.6@6    101s
+[resnet50_finetune_s2] ep   7 train 0.669/ 95.1  val 0.918/ 83.5  best 83.5@7    122s
+[resnet50_finetune_s2] ep   8 train 0.640/ 96.5  val 0.935/ 85.1  best 85.1@8    143s
+[resnet50_finetune_s2] ep   9 train 0.624/ 97.6  val 0.888/ 81.8  best 85.1@8    163s
+[resnet50_finetune_s2] ep  10 train 0.592/ 98.1  val 0.898/ 85.1  best 85.1@10    183s
+[resnet50_finetune_s2] ep  11 train 0.589/ 97.9  val 0.866/ 86.8  best 86.8@11    202s
+[resnet50_finetune_s2] ep  12 train 0.568/ 98.3  val 0.869/ 84.3  best 86.8@11    223s
+[resnet50_finetune_s2] ep  13 train 0.558/ 98.8  val 0.880/ 86.0  best 86.8@11    243s
+[resnet50_finetune_s2] ep  14 train 0.548/ 99.5  val 0.869/ 86.0  best 86.8@11    263s
+[resnet50_finetune_s2] ep  15 train 0.549/ 99.3  val 0.884/ 85.1  best 86.8@11    282s
+[resnet50_finetune_s2] ep  16 train 0.542/ 99.7  val 0.872/ 86.8  best 86.8@11    302s
+[resnet50_finetune_s2] ep  17 train 0.535/ 99.8  val 0.885/ 85.1  best 86.8@11    321s
+[resnet50_finetune_s2] ep  18 train 0.538/ 99.7  val 0.875/ 86.0  best 86.8@11    341s
+[resnet50_finetune_s2] ep  19 train 0.538/ 99.7  val 0.873/ 87.6  best 87.6@19    361s
+[resnet50_finetune_s2] ep  20 train 0.527/100.0  val 0.860/ 86.0  best 87.6@19    379s
+[resnet50_finetune_s2] ep  21 train 0.528/ 99.7  val 0.865/ 86.8  best 87.6@19    398s
+[resnet50_finetune_s2] ep  22 train 0.526/ 99.8  val 0.876/ 86.0  best 87.6@19    419s
+[resnet50_finetune_s2] ep  23 train 0.520/100.0  val 0.872/ 86.0  best 87.6@19    438s
+[resnet50_finetune_s2] ep  24 train 0.525/ 99.8  val 0.865/ 86.8  best 87.6@19    458s
+[resnet50_finetune_s2] ep  25 train 0.523/ 99.8  val 0.863/ 86.8  best 87.6@19    477s
+[resnet50_finetune_s2] ep  26 train 0.523/100.0  val 0.864/ 86.8  best 87.6@19    496s
+[resnet50_finetune_s2] ep  27 train 0.523/100.0  val 0.862/ 86.0  best 87.6@19    516s
+[resnet50_finetune_s2] ep  28 train 0.529/100.0  val 0.864/ 86.0  best 87.6@19    536s
+[resnet50_finetune_s2] ep  29 train 0.523/100.0  val 0.867/ 86.0  best 87.6@19    555s
+==> resnet50_finetune_s2         val= 87.6 test= 79.3 train= 99.7 ep= 19 (9.3 min)

@@ -1,0 +1,69 @@
+{
+  "alexnet": {
+    "name": "alexnet_trial_029",
+    "per_seed": [
+      {
+        "model": "final_topk__trial_029_s0",
+        "test_acc": 71.074378490448,
+        "test_acc_tta": 71.074378490448
+      },
+      {
+        "model": "final_topk__trial_029_s1",
+        "test_acc": 77.68595218658447,
+        "test_acc_tta": 74.38016533851624
+      },
+      {
+        "model": "final_topk__trial_029_s2",
+        "test_acc": 69.42148804664612,
+        "test_acc_tta": 71.90082669258118
+      }
+    ],
+    "mean_test_acc": 72.72727290789287,
+    "std_test_acc": 4.3731438172665955,
+    "mean_test_acc_tta": 72.45179017384847,
+    "ensemble_test_acc": 73.55371713638306,
+    "ensemble_tta_test_acc": 71.074378490448,
+    "config": {
+      "optimizer": "adamw",
+      "lr": 0.0012692260357064,
+      "weight_decay": 0.0001845441095108,
+      "img_size": 128,
+      "stem": "fine",
+      "width": 1.0,
+      "fc": 256,
+      "bn": true,
+      "dropout": 0.0,
+      "conv_dropout": 0.0,
+      "aug": "flips",
+      "batch_size": 16,
+      "label_smoothing": 0.1,
+      "epochs": 80,
+      "patience": 20
+    }
+  },
+  "transfer": {
+    "name": "resnet50_finetune",
+    "per_seed": [
+      {
+        "model": "transfer__resnet50_finetune_s0",
+        "test_acc": 83.47107172012329,
+        "test_acc_tta": 81.81818127632141
+      },
+      {
+        "model": "transfer__resnet50_finetune_s1",
+        "test_acc": 79.33884263038635,
+        "test_acc_tta": 77.68595218658447
+      },
+      {
+        "model": "transfer__resnet50_finetune_s2",
+        "test_acc": 79.33884263038635,
+        "test_acc_tta": 80.16529083251953
+      }
+    ],
+    "mean_test_acc": 80.71625232696533,
+    "std_test_acc": 2.3857435773128235,
+    "mean_test_acc_tta": 79.88980809847514,
+    "ensemble_test_acc": 83.47107172012329,
+    "ensemble_tta_test_acc": 80.16529083251953
+  }
+}

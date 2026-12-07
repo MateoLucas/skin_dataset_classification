@@ -1,0 +1,268 @@
+Top configs de la búsqueda:
+           run  best_val_acc   test_acc optimizer        lr  weight_decay  img_size  stem  width    fc    bn  dropout  conv_dropout    aug  batch_size  label_smoothing  epochs  patience
+49  trial_049     80.991736  71.900827     adamw  0.000979      0.019632        96  fine    1.0   256  True      0.5           0.0    geo          32              0.1      80        20
+40  trial_040     80.991736  71.900827     adamw  0.000374      0.021515       160  fine    1.0  1024  True      0.0           0.0  flips          16              0.1      80        20
+21  trial_021     80.165289  68.595040     adamw  0.000890      0.003903       128  fine    1.0   256  True      0.4           0.0    geo          32              0.1      80        20
+29  trial_029     79.338843  76.859504     adamw  0.001269      0.000185       128  fine    1.0   256  True      0.0           0.0  flips          16              0.1      80        20
+45  trial_045     79.338843  70.247936     adamw  0.000792      0.023074        96  fine    1.0  1024  True      0.1           0.0  flips          16              0.1      80        20
+2026/12/07 17:32:56 INFO mlflow.tracking.fluent: Experiment with name 'final_topk' does not exist. Creating a new experiment.
+trial_049_s0: val=79.3 test=68.6
+trial_049_s1: val=77.7 test=71.9
+trial_049_s2: val=79.3 test=69.4
+trial_040_s0: val=79.3 test=71.1
+trial_040_s1: val=75.2 test=70.2
+trial_040_s2: val=76.0 test=69.4
+trial_021_s0: val=78.5 test=62.8
+trial_021_s1: val=79.3 test=68.6
+trial_021_s2: val=74.4 test=69.4
+trial_029_s0: val=78.5 test=71.1
+trial_029_s1: val=80.2 test=77.7
+trial_029_s2: val=79.3 test=69.4
+trial_045_s0: val=80.2 test=68.6
+trial_045_s1: val=77.7 test=72.7
+trial_045_s2: val=79.3 test=71.9
+
+Top-k con 3 semillas:
+            val_mean  val_std  test_mean  test_std  train_mean
+group                                                        
+trial_029     79.34     0.83      72.73      4.37       96.23
+trial_045     79.06     1.26      71.07      2.19       93.24
+trial_049     78.79     0.95      69.97      1.72       86.81
+trial_021     77.41     2.66      66.94      3.60       82.75
+trial_040     76.86     2.19      70.25      0.83       93.58
+                            precision    recall  f1-score   support
+
+         Actinic keratosis      0.500     0.357     0.417        14
+         Atopic Dermatitis      0.688     0.917     0.786        12
+          Benign keratosis      0.875     0.933     0.903        15
+            Dermatofibroma      0.875     0.500     0.636        14
+         Melanocytic nevus      0.818     0.643     0.720        14
+                  Melanoma      0.692     0.643     0.667        14
+   Squamous cell carcinoma      0.435     0.714     0.541        14
+Tinea Ringworm Candidiasis      0.857     0.667     0.750         9
+           Vascular lesion      0.882     1.000     0.938        15
+
+                  accuracy                          0.711       121
+                 macro avg      0.736     0.708     0.706       121
+              weighted avg      0.734     0.711     0.707       121
+
+
+Transfer:
+                       val_mean  test_mean  n
+group                                       
+resnet50_finetune        87.33      80.72  3
+resnet18_finetune        86.50      80.44  3
+alexnet_finetune         82.37      75.48  3
+resnet18_featextract     81.82      70.25  1
+                            precision    recall  f1-score   support
+
+         Actinic keratosis      0.571     0.286     0.381        14
+         Atopic Dermatitis      1.000     1.000     1.000        12
+          Benign keratosis      1.000     0.933     0.966        15
+            Dermatofibroma      0.818     0.643     0.720        14
+         Melanocytic nevus      0.786     0.786     0.786        14
+                  Melanoma      0.733     0.786     0.759        14
+   Squamous cell carcinoma      0.545     0.857     0.667        14
+Tinea Ringworm Candidiasis      0.900     1.000     0.947         9
+           Vascular lesion      0.938     1.000     0.968        15
+
+                  accuracy                          0.802       121
+                 macro avg      0.810     0.810     0.799       121
+              weighted avg      0.806     0.802     0.793       121
+
+{
+  "alexnet": {
+    "name": "alexnet_trial_029",
+    "per_seed": [
+      {
+        "model": "final_topk__trial_029_s0",
+        "test_acc": 71.074378490448,
+        "test_acc_tta": 71.074378490448
+      },
+      {
+        "model": "final_topk__trial_029_s1",
+        "test_acc": 77.68595218658447,
+        "test_acc_tta": 74.38016533851624
+      },
+      {
+        "model": "final_topk__trial_029_s2",
+        "test_acc": 69.42148804664612,
+        "test_acc_tta": 71.90082669258118
+      }
+    ],
+    "mean_test_acc": 72.72727290789287,
+    "std_test_acc": 3.5706569747034,
+    "mean_test_acc_tta": 72.45179017384847,
+    "ensemble_test_acc": 73.55371713638306,
+    "ensemble_tta_test_acc": 71.074378490448,
+    "config": {
+      "optimizer": "adamw",
+      "lr": 0.0012692260357064,
+      "weight_decay": 0.0001845441095108,
+      "img_size": 128,
+      "stem": "fine",
+      "width": 1.0,
+      "fc": 256,
+      "bn": true,
+      "dropout": 0.0,
+      "conv_dropout": 0.0,
+      "aug": "flips",
+      "batch_size": 16,
+      "label_smoothing": 0.1,
+      "epochs": 80,
+      "patience": 20
+    }
+  },
+  "transfer": {
+    "name": "resnet50_finetune",
+    "per_seed": [
+      {
+        "model": "transfer__resnet50_finetune_s0",
+        "test_acc": 83.47107172012329,
+        "test_acc_tta": 81.81818127632141
+      },
+      {
+        "model": "transfer__resnet50_finetune_s1",
+        "test_acc": 79.33884263038635,
+        "test_acc_tta": 77.68595218658447
+      },
+      {
+        "model": "transfer__resnet50_finetune_s2",
+        "test_acc": 79.33884263038635,
+        "test_acc_tta": 80.16529083251953
+      }
+    ],
+    "mean_test_acc": 80.71625232696533,
+    "std_test_acc": 1.9479514738462025,
+    "mean_test_acc_tta": 79.88980809847514,
+    "ensemble_test_acc": 83.47107172012329,
+    "ensemble_tta_test_acc": 80.16529083251953
+  }
+}
+
+===== Re-ejecución (solo evaluación; desvío muestral ddof=1) =====
+Top configs de la búsqueda:
+           run  best_val_acc   test_acc optimizer        lr  weight_decay  img_size  stem  width    fc    bn  dropout  conv_dropout    aug  batch_size  label_smoothing  epochs  patience
+49  trial_049     80.991736  71.900827     adamw  0.000979      0.019632        96  fine    1.0   256  True      0.5           0.0    geo          32              0.1      80        20
+40  trial_040     80.991736  71.900827     adamw  0.000374      0.021515       160  fine    1.0  1024  True      0.0           0.0  flips          16              0.1      80        20
+21  trial_021     80.165289  68.595040     adamw  0.000890      0.003903       128  fine    1.0   256  True      0.4           0.0    geo          32              0.1      80        20
+29  trial_029     79.338843  76.859504     adamw  0.001269      0.000185       128  fine    1.0   256  True      0.0           0.0  flips          16              0.1      80        20
+45  trial_045     79.338843  70.247936     adamw  0.000792      0.023074        96  fine    1.0  1024  True      0.1           0.0  flips          16              0.1      80        20
+
+Top-k con 3 semillas:
+            val_mean  val_std  test_mean  test_std  train_mean
+group                                                        
+trial_029     79.34     0.83      72.73      4.37       96.23
+trial_045     79.06     1.26      71.07      2.19       93.24
+trial_049     78.79     0.95      69.97      1.72       86.81
+trial_021     77.41     2.66      66.94      3.60       82.75
+trial_040     76.86     2.19      70.25      0.83       93.58
+                            precision    recall  f1-score   support
+
+         Actinic keratosis      0.500     0.357     0.417        14
+         Atopic Dermatitis      0.688     0.917     0.786        12
+          Benign keratosis      0.875     0.933     0.903        15
+            Dermatofibroma      0.875     0.500     0.636        14
+         Melanocytic nevus      0.818     0.643     0.720        14
+                  Melanoma      0.692     0.643     0.667        14
+   Squamous cell carcinoma      0.435     0.714     0.541        14
+Tinea Ringworm Candidiasis      0.857     0.667     0.750         9
+           Vascular lesion      0.882     1.000     0.938        15
+
+                  accuracy                          0.711       121
+                 macro avg      0.736     0.708     0.706       121
+              weighted avg      0.734     0.711     0.707       121
+
+
+Transfer:
+                       val_mean  test_mean  n
+group                                       
+resnet50_finetune        87.33      80.72  3
+resnet18_finetune        86.50      80.44  3
+alexnet_finetune         82.37      75.48  3
+resnet18_featextract     81.82      70.25  1
+                            precision    recall  f1-score   support
+
+         Actinic keratosis      0.571     0.286     0.381        14
+         Atopic Dermatitis      1.000     1.000     1.000        12
+          Benign keratosis      1.000     0.933     0.966        15
+            Dermatofibroma      0.818     0.643     0.720        14
+         Melanocytic nevus      0.786     0.786     0.786        14
+                  Melanoma      0.733     0.786     0.759        14
+   Squamous cell carcinoma      0.545     0.857     0.667        14
+Tinea Ringworm Candidiasis      0.900     1.000     0.947         9
+           Vascular lesion      0.938     1.000     0.968        15
+
+                  accuracy                          0.802       121
+                 macro avg      0.810     0.810     0.799       121
+              weighted avg      0.806     0.802     0.793       121
+
+{
+  "alexnet": {
+    "name": "alexnet_trial_029",
+    "per_seed": [
+      {
+        "model": "final_topk__trial_029_s0",
+        "test_acc": 71.074378490448,
+        "test_acc_tta": 71.074378490448
+      },
+      {
+        "model": "final_topk__trial_029_s1",
+        "test_acc": 77.68595218658447,
+        "test_acc_tta": 74.38016533851624
+      },
+      {
+        "model": "final_topk__trial_029_s2",
+        "test_acc": 69.42148804664612,
+        "test_acc_tta": 71.90082669258118
+      }
+    ],
+    "mean_test_acc": 72.72727290789287,
+    "std_test_acc": 4.3731438172665955,
+    "mean_test_acc_tta": 72.45179017384847,
+    "ensemble_test_acc": 73.55371713638306,
+    "ensemble_tta_test_acc": 71.074378490448,
+    "config": {
+      "optimizer": "adamw",
+      "lr": 0.0012692260357064,
+      "weight_decay": 0.0001845441095108,
+      "img_size": 128,
+      "stem": "fine",
+      "width": 1.0,
+      "fc": 256,
+      "bn": true,
+      "dropout": 0.0,
+      "conv_dropout": 0.0,
+      "aug": "flips",
+      "batch_size": 16,
+      "label_smoothing": 0.1,
+      "epochs": 80,
+      "patience": 20
+    }
+  },
+  "transfer": {
+    "name": "resnet50_finetune",
+    "per_seed": [
+      {
+        "model": "transfer__resnet50_finetune_s0",
+        "test_acc": 83.47107172012329,
+        "test_acc_tta": 81.81818127632141
+      },
+      {
+        "model": "transfer__resnet50_finetune_s1",
+        "test_acc": 79.33884263038635,
+        "test_acc_tta": 77.68595218658447
+      },
+      {
+        "model": "transfer__resnet50_finetune_s2",
+        "test_acc": 79.33884263038635,
+        "test_acc_tta": 80.16529083251953
+      }
+    ],
+    "mean_test_acc": 80.71625232696533,
+    "std_test_acc": 2.3857435773128235,
+    "mean_test_acc_tta": 79.88980809847514,
+    "ensemble_test_acc": 83.47107172012329,
+    "ensemble_tta_test_acc": 80.16529083251953
+  }
+}
