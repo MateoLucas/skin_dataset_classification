@@ -1,0 +1,15 @@
+artifact_uri: file:///home/mateo/Documents/ITBA/redesn/skin-dataset-classification-main/mlruns/889541353979822837/e993fdd2657e42d09f6d9d458130ecb9/artifacts
+end_time: 1780155067377
+entry_point_name: ''
+experiment_id: '889541353979822837'
+lifecycle_stage: active
+run_id: e993fdd2657e42d09f6d9d458130ecb9
+run_name: learned-gnat-653
+run_uuid: e993fdd2657e42d09f6d9d458130ecb9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780155060602
+status: 4
+tags: []
+user_id: mateo

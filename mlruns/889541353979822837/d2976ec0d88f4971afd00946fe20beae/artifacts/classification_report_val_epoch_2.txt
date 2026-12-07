@@ -1,0 +1,15 @@
+                            precision    recall  f1-score   support
+
+         Actinic keratosis       0.29      0.50      0.36        20
+         Atopic Dermatitis       0.58      0.90      0.70        21
+          Benign keratosis       0.84      0.80      0.82        20
+            Dermatofibroma       0.00      0.00      0.00        20
+         Melanocytic nevus       0.89      0.40      0.55        20
+                  Melanoma       0.43      0.45      0.44        20
+   Squamous cell carcinoma       0.14      0.20      0.17        20
+Tinea Ringworm Candidiasis       0.83      0.25      0.38        20
+           Vascular lesion       0.50      0.75      0.60        20
+
+                  accuracy                           0.48       181
+                 macro avg       0.50      0.47      0.45       181
+              weighted avg       0.50      0.48      0.45       181

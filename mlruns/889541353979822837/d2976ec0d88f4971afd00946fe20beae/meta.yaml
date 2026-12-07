@@ -1,0 +1,15 @@
+artifact_uri: file:///home/mateo/Documents/ITBA/redesn/skin-dataset-classification-main/mlruns/889541353979822837/d2976ec0d88f4971afd00946fe20beae/artifacts
+end_time: 1780155323036
+entry_point_name: ''
+experiment_id: '889541353979822837'
+lifecycle_stage: active
+run_id: d2976ec0d88f4971afd00946fe20beae
+run_name: funny-crane-763
+run_uuid: d2976ec0d88f4971afd00946fe20beae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780155210774
+status: 3
+tags: []
+user_id: mateo
