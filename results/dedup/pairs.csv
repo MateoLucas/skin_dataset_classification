@@ -1,0 +1,71 @@
+path_a,path_b,tipo,inliers,det,coverage,corr_hp,label_a,label_b,splits
+train/Atopic Dermatitis/1_14.jpg,val/Atopic Dermatitis/1_14.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_nejmicm1013871_f1.jpeg,val/Tinea Ringworm Candidiasis/aug_0_nejmicm1013871_f1.jpeg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_gWKFl81gOGebKIRUWg13lgp-O7X7GXiX1IOOqXBw-f2w.jpg,val/Tinea Ringworm Candidiasis/aug_0_gWKFl81gOGebKIRUWg13lgp-O7X7GXiX1IOOqXBw-f2w.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_15.jpg,val/Atopic Dermatitis/1_15.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_IJD-62-227-g006.jpg,val/Tinea Ringworm Candidiasis/aug_0_IJD-62-227-g006.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_35.jpg,val/Atopic Dermatitis/1_35.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_25.jpg,val/Atopic Dermatitis/1_25.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_29.jpg,val/Atopic Dermatitis/1_29.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_Direct-microscopic-examination-revealed-endothrix-infection-with-chains-of-conidia-in-and_Q320.jpg,val/Tinea Ringworm Candidiasis/aug_0_Direct-microscopic-examination-revealed-endothrix-infection-with-chains-of-conidia-in-and_Q320.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_36.jpg,val/Atopic Dermatitis/1_36.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_49.jpg,train/Atopic Dermatitis/1_51.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-train
+train/Tinea Ringworm Candidiasis/aug_0_image.png,val/Tinea Ringworm Candidiasis/aug_0_image.png,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_44.jpg,val/Atopic Dermatitis/1_44.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_20.jpg,val/Atopic Dermatitis/1_20.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_gr6.jpg,val/Tinea Ringworm Candidiasis/aug_0_gr6.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_24.jpg,val/Atopic Dermatitis/1_24.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_27.jpg,val/Atopic Dermatitis/1_27.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_Rid-of-Ringworm-HS001.jpg,val/Tinea Ringworm Candidiasis/aug_0_Rid-of-Ringworm-HS001.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_41.jpg,val/Atopic Dermatitis/1_41.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_16.jpg,val/Atopic Dermatitis/1_16.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_18.jpg,val/Atopic Dermatitis/1_18.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_42.jpg,val/Atopic Dermatitis/1_42.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_dermatomycosis-corporis-3.jpg,val/Tinea Ringworm Candidiasis/aug_0_dermatomycosis-corporis-3.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_43.jpg,val/Atopic Dermatitis/1_43.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_pha-259018.jpg,val/Tinea Ringworm Candidiasis/aug_0_pha-259018.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_19.jpg,val/Atopic Dermatitis/1_19.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_30.jpg,val/Atopic Dermatitis/1_30.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_26.jpg,val/Atopic Dermatitis/1_26.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Atopic Dermatitis/1_23.jpg,val/Atopic Dermatitis/1_23.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_Daad-khujli-kya-hai-or-daad-ka-treatment-ilaj-in-Hindi.jpg,val/Tinea Ringworm Candidiasis/aug_0_Daad-khujli-kya-hai-or-daad-ka-treatment-ilaj-in-Hindi.jpg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_17.jpg,val/Atopic Dermatitis/1_17.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_natural-treatment-Daad-khaj-khujli-ringworm-home-treatment-home-remedies-fungal-infection-treatment-symptom-pictures-diagnosis-hindi-gimtrend.blogspot.com.jpeg,val/Tinea Ringworm Candidiasis/aug_0_natural-treatment-Daad-khaj-khujli-ringworm-home-treatment-home-remedies-fungal-infection-treatment-symptom-pictures-diagnosis-hindi-gimtrend.blogspot.com.jpeg,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Tinea Ringworm Candidiasis/aug_0_Cv-1.png,val/Tinea Ringworm Candidiasis/aug_0_Cv-1.png,copia exacta,,,1.0,1.0,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Atopic Dermatitis/1_39.jpg,val/Atopic Dermatitis/1_39.jpg,copia exacta,,,1.0,1.0,Atopic Dermatitis,Atopic Dermatitis,train-val
+train/Actinic keratosis/ISIC_0025992.jpg,train/Actinic keratosis/ISIC_0026149.jpg,misma lesión,25.0,0.9791828377586377,0.9811666666666666,0.4196983277797699,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0026171.jpg,train/Actinic keratosis/ISIC_0030655.jpg,misma lesión,173.0,1.080728872661604,0.7903166666666667,0.8206033706665039,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0026709.jpg,train/Actinic keratosis/ISIC_0028619.jpg,misma lesión,16.0,5.919760159056178,1.0,0.4149840176105499,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0026729.jpg,train/Actinic keratosis/ISIC_0028063.jpg,misma lesión,16.0,0.8780462004432175,0.7428916666666666,0.5936656594276428,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0027447.jpg,train/Actinic keratosis/ISIC_0027536.jpg,misma lesión,49.0,1.8760644941680624,1.0,0.6739481687545776,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0027615.jpg,train/Actinic keratosis/ISIC_0028990.jpg,misma lesión,15.0,1.078429446119399,1.0,0.5945627093315125,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0027950.jpg,train/Actinic keratosis/ISIC_0030877.jpg,misma lesión,17.0,1.0082768901666033,0.927875,0.6734088063240051,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0028076.jpg,train/Actinic keratosis/ISIC_0030142.jpg,misma lesión,37.0,0.871595173149507,0.8230666666666666,0.4050753116607666,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0028314.jpg,train/Actinic keratosis/ISIC_0030142.jpg,misma lesión,28.0,1.1203490377414735,0.9324833333333333,0.6300928592681885,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0029041.jpg,train/Actinic keratosis/ISIC_0031040.jpg,misma lesión,31.0,0.3788397105584759,0.34021666666666667,0.638759970664978,Actinic keratosis,Actinic keratosis,train-train
+train/Actinic keratosis/ISIC_0029041.jpg,val/Actinic keratosis/ISIC_0030242.jpg,misma lesión,29.0,0.35516645423587745,0.29763333333333336,0.7010340690612793,Actinic keratosis,Actinic keratosis,train-val
+train/Atopic Dermatitis/1_43.jpg,train/Atopic Dermatitis/1_53.jpg,misma lesión,30.0,7.340393423738507,1.0,0.4220263957977295,Atopic Dermatitis,Atopic Dermatitis,train-train
+train/Atopic Dermatitis/1_59.jpg,train/Atopic Dermatitis/1_60.jpg,misma lesión,59.0,3.046133467792957,1.0,0.51090407371521,Atopic Dermatitis,Atopic Dermatitis,train-train
+train/Dermatofibroma/ISIC_0025622.jpg,val/Dermatofibroma/ISIC_0029824.jpg,misma lesión,44.0,0.40545075831635746,0.3631333333333333,0.829014003276825,Dermatofibroma,Dermatofibroma,train-val
+train/Dermatofibroma/ISIC_0027008.jpg,train/Dermatofibroma/ISIC_0028790.jpg,misma lesión,45.0,0.3884980857323251,0.4021166666666667,0.7023805379867554,Dermatofibroma,Dermatofibroma,train-train
+train/Dermatofibroma/ISIC_0027488.jpg,train/Dermatofibroma/ISIC_0033422.jpg,misma lesión,23.0,2.3376010018413287,1.0,0.881350576877594,Dermatofibroma,Dermatofibroma,train-train
+train/Dermatofibroma/ISIC_0028880.jpg,train/Dermatofibroma/ISIC_0031309.jpg,misma lesión,92.0,2.304578136528726,1.0,0.5860203504562378,Dermatofibroma,Dermatofibroma,train-train
+train/Dermatofibroma/ISIC_0031372.jpg,val/Dermatofibroma/ISIC_0026313.jpg,misma lesión,22.0,0.36008109093308716,0.3745583333333333,0.5134426355361938,Dermatofibroma,Dermatofibroma,train-val
+train/Squamous cell carcinoma/ISIC_0026083.jpg,train/Squamous cell carcinoma/ISIC_0028872.jpg,misma lesión,33.0,0.7423715832462158,0.6769833333333334,0.6448115706443787,Squamous cell carcinoma,Squamous cell carcinoma,train-train
+train/Squamous cell carcinoma/ISIC_0026492.jpg,val/Squamous cell carcinoma/ISIC_0027753.jpg,misma lesión,17.0,0.8293433073720569,0.7927916666666667,0.43899181485176086,Squamous cell carcinoma,Squamous cell carcinoma,train-val
+train/Squamous cell carcinoma/ISIC_0028232.jpg,train/Squamous cell carcinoma/ISIC_0028816.jpg,misma lesión,23.0,2.00902497113498,1.0,0.5464408993721008,Squamous cell carcinoma,Squamous cell carcinoma,train-train
+train/Squamous cell carcinoma/ISIC_0029043.jpg,val/Squamous cell carcinoma/ISIC_0025247.jpg,misma lesión,25.0,1.0809411266625202,0.8133333333333334,0.8028314709663391,Squamous cell carcinoma,Squamous cell carcinoma,train-val
+train/Tinea Ringworm Candidiasis/afp20080515p1415-f2.jpg,train/Tinea Ringworm Candidiasis/aug_0_afp20080515p1415-f2.jpg,copia transformada,13.0,-0.8981651332606246,0.8979019292604502,0.6366320252418518,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-train
+train/Tinea Ringworm Candidiasis/aug_0_image.png,val/Tinea Ringworm Candidiasis/aug_0_jock-itch-1024x683.jpeg,misma lesión,184.0,0.5174456824425623,0.468796992481203,0.8246471881866455,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,train-val
+train/Vascular lesion/ISIC_0024904.jpg,train/Vascular lesion/ISIC_0026092.jpg,misma lesión,70.0,0.7583858236375701,0.7399666666666667,0.5392677187919617,Vascular lesion,Vascular lesion,train-train
+train/Vascular lesion/ISIC_0025578.jpg,train/Vascular lesion/ISIC_0029448.jpg,misma lesión,31.0,0.219751417972305,0.23063333333333333,0.7170851826667786,Vascular lesion,Vascular lesion,train-train
+train/Vascular lesion/ISIC_0031270.jpg,val/Vascular lesion/ISIC_0031197.jpg,misma lesión,15.0,0.4563678462310744,0.27905833333333335,0.49540475010871887,Vascular lesion,Vascular lesion,train-val
+val/Dermatofibroma/ISIC_0029760.jpg,val/Dermatofibroma/ISIC_0030555.jpg,misma lesión,47.0,0.5511315524457238,0.500925,0.8427351713180542,Dermatofibroma,Dermatofibroma,val-val
+val/Squamous cell carcinoma/ISIC_0026206.jpg,val/Squamous cell carcinoma/ISIC_0027303.jpg,misma lesión,51.0,0.34655243645173106,0.35486666666666666,0.6672030687332153,Squamous cell carcinoma,Squamous cell carcinoma,val-val
+val/Tinea Ringworm Candidiasis/aug_0_image.png,val/Tinea Ringworm Candidiasis/aug_0_jock-itch-1024x683.jpeg,misma lesión,184.0,0.5174456824425623,0.468796992481203,0.8246471881866455,Tinea Ringworm Candidiasis,Tinea Ringworm Candidiasis,val-val
+train/Benign keratosis/ISIC_0014574_downsampled.jpg,train/Benign keratosis/ISIC_0014575_downsampled.jpg,misma lesión,,,,,Benign keratosis,Benign keratosis,train-train
+train/Dermatofibroma/ISIC_0028346.jpg,train/Dermatofibroma/ISIC_0031344.jpg,misma lesión,,,,,Dermatofibroma,Dermatofibroma,train-train
+train/Dermatofibroma/ISIC_0029130.jpg,train/Dermatofibroma/ISIC_0031799.jpg,misma lesión,,,,,Dermatofibroma,Dermatofibroma,train-train
+train/Actinic keratosis/ISIC_0024763.jpg,train/Actinic keratosis/ISIC_0031228.jpg,misma lesión,,,,,Actinic keratosis,Actinic keratosis,train-train
+train/Dermatofibroma/ISIC_0029248.jpg,val/Dermatofibroma/ISIC_0030442.jpg,misma lesión,,,,,Dermatofibroma,Dermatofibroma,train-val
+val/Dermatofibroma/ISIC_0026473.jpg,val/Dermatofibroma/ISIC_0026789.jpg,misma lesión,,,,,Dermatofibroma,Dermatofibroma,val-val

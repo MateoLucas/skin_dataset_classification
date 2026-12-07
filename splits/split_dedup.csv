@@ -1,0 +1,844 @@
+path,label,split,lesion_group,orig_split,width,height,md5
+data/Split_smol/train/Actinic keratosis/ISIC_0024468.jpg,Actinic keratosis,train,0,train,600,450,771786422e61a88ae80100c8a65cefcb
+data/Split_smol/train/Actinic keratosis/ISIC_0024470.jpg,Actinic keratosis,train,1,train,600,450,902255b9eec85003c15b477ef70b3212
+data/Split_smol/train/Actinic keratosis/ISIC_0024707.jpg,Actinic keratosis,val,2,train,600,450,348b4124898ceaee7ddb506c5f2e3bd6
+data/Split_smol/train/Actinic keratosis/ISIC_0024763.jpg,Actinic keratosis,train,60,train,600,450,8670ffc131caf448ceb030b9dda2364b
+data/Split_smol/train/Actinic keratosis/ISIC_0024771.jpg,Actinic keratosis,train,3,train,600,450,99d90af8371187307b573e3912e7525c
+data/Split_smol/train/Actinic keratosis/ISIC_0024800.jpg,Actinic keratosis,train,4,train,600,450,bbe4df5f9780d032549a562f7fe10f8d
+data/Split_smol/train/Actinic keratosis/ISIC_0024913.jpg,Actinic keratosis,train,5,train,600,450,0aa4ddb4343242bf2dc4a2469ff98087
+data/Split_smol/train/Actinic keratosis/ISIC_0024948.jpg,Actinic keratosis,train,6,train,600,450,7aa37685c6b7ccb0625e4a046bb81835
+data/Split_smol/train/Actinic keratosis/ISIC_0025780.jpg,Actinic keratosis,train,7,train,600,450,49c2aac942a021dd609b2e6aee31b9a3
+data/Split_smol/train/Actinic keratosis/ISIC_0025953.jpg,Actinic keratosis,val,8,train,600,450,21085a8ff1fc014fd45a31ea365cc57d
+data/Split_smol/train/Actinic keratosis/ISIC_0025957.jpg,Actinic keratosis,train,9,train,600,450,9e5e7591db8ce4f4f8156c83937fdd60
+data/Split_smol/train/Actinic keratosis/ISIC_0025992.jpg,Actinic keratosis,train,10,train,600,450,1b3d0725cd7a6b80a1f56d6106357dc3
+data/Split_smol/train/Actinic keratosis/ISIC_0026149.jpg,Actinic keratosis,train,10,train,600,450,126ef83cdbbfc8f1e2ef5650c977a422
+data/Split_smol/train/Actinic keratosis/ISIC_0026171.jpg,Actinic keratosis,train,55,train,600,450,07db859d44a1ecef39c22493b7dd3de0
+data/Split_smol/train/Actinic keratosis/ISIC_0026457.jpg,Actinic keratosis,train,11,train,600,450,f4d202b4aca58697bedc09a5d7d3b408
+data/Split_smol/train/Actinic keratosis/ISIC_0026525.jpg,Actinic keratosis,train,12,train,600,450,6bb5cd07236914493d72160a55a174c7
+data/Split_smol/train/Actinic keratosis/ISIC_0026575.jpg,Actinic keratosis,train,13,train,600,450,90fb137a3fd337afa6d3ee8f162df356
+data/Split_smol/train/Actinic keratosis/ISIC_0026625.jpg,Actinic keratosis,val,14,train,600,450,521e517ffa2928ceba0eba842015ec4e
+data/Split_smol/train/Actinic keratosis/ISIC_0026626.jpg,Actinic keratosis,val,15,train,600,450,e4897bd14f781db74fa52db712e68abf
+data/Split_smol/train/Actinic keratosis/ISIC_0026702.jpg,Actinic keratosis,train,16,train,600,450,04f933a406e6be8b0060992ce54cceee
+data/Split_smol/train/Actinic keratosis/ISIC_0026709.jpg,Actinic keratosis,train,34,train,600,450,e0ec5da479269b666c4fb545e192833a
+data/Split_smol/train/Actinic keratosis/ISIC_0026729.jpg,Actinic keratosis,train,28,train,600,450,42a5e6946add48922adab02f5743bff8
+data/Split_smol/train/Actinic keratosis/ISIC_0026848.jpg,Actinic keratosis,train,17,train,600,450,698af08876d9f04b126e10be34807f54
+data/Split_smol/train/Actinic keratosis/ISIC_0026857.jpg,Actinic keratosis,train,18,train,600,450,b1388d96e42b380440ec7b07fd7396e2
+data/Split_smol/train/Actinic keratosis/ISIC_0026905.jpg,Actinic keratosis,val,19,train,600,450,3b3c5f57fb6bfa63ef2e04c5386ee985
+data/Split_smol/train/Actinic keratosis/ISIC_0027172.jpg,Actinic keratosis,val,20,train,600,450,b6d8681d7c2044c47e510a212377e309
+data/Split_smol/train/Actinic keratosis/ISIC_0027254.jpg,Actinic keratosis,train,21,train,600,450,8d99574c7f6a447565b8837df69cab7f
+data/Split_smol/train/Actinic keratosis/ISIC_0027447.jpg,Actinic keratosis,train,22,train,600,450,419fff7d7cd04bb43e78928d51af089e
+data/Split_smol/train/Actinic keratosis/ISIC_0027536.jpg,Actinic keratosis,train,22,train,600,450,853b242e20c5b1543306bfe805b656a6
+data/Split_smol/train/Actinic keratosis/ISIC_0027562.jpg,Actinic keratosis,train,23,train,600,450,cebc88c7f46f84933467ef316cf569cf
+data/Split_smol/train/Actinic keratosis/ISIC_0027588.jpg,Actinic keratosis,train,24,train,600,450,37e2e804edb5b6f62a514abce3f1fc77
+data/Split_smol/train/Actinic keratosis/ISIC_0027615.jpg,Actinic keratosis,train,37,train,600,450,2468426b7ebd9d614d3cf6311e71a9f2
+data/Split_smol/train/Actinic keratosis/ISIC_0027650.jpg,Actinic keratosis,train,25,train,600,450,a58f5d8baecd91781691d3f86cf855ba
+data/Split_smol/train/Actinic keratosis/ISIC_0027829.jpg,Actinic keratosis,train,26,train,600,450,77279dff0cf7f4cdbbd2f73fbeb7f753
+data/Split_smol/train/Actinic keratosis/ISIC_0027884.jpg,Actinic keratosis,train,27,train,600,450,ef05c9a48b140aceb92ef88f296634a3
+data/Split_smol/train/Actinic keratosis/ISIC_0027950.jpg,Actinic keratosis,train,58,train,600,450,3d5f32c0236230de072e1a11ee543527
+data/Split_smol/train/Actinic keratosis/ISIC_0028063.jpg,Actinic keratosis,train,28,train,600,450,ca4dd45a312e1231b5bcc71e6ae79661
+data/Split_smol/train/Actinic keratosis/ISIC_0028076.jpg,Actinic keratosis,test,51,train,600,450,e827c1e7619d8c8478a102a425391836
+data/Split_smol/train/Actinic keratosis/ISIC_0028190.jpg,Actinic keratosis,train,29,train,600,450,fc9af2ea5497d13015032b5e709c4411
+data/Split_smol/train/Actinic keratosis/ISIC_0028314.jpg,Actinic keratosis,test,51,train,600,450,bf17f38e0c4093433dcdedb70f32613b
+data/Split_smol/train/Actinic keratosis/ISIC_0028370.jpg,Actinic keratosis,train,30,train,600,450,61340c8050102d9c65eafd5bf3fa2933
+data/Split_smol/train/Actinic keratosis/ISIC_0028393.jpg,Actinic keratosis,train,31,train,600,450,47adf21228e58d946902010424583dd6
+data/Split_smol/train/Actinic keratosis/ISIC_0028517.jpg,Actinic keratosis,train,32,train,600,450,fe30c08df8b9fbc0cfeab2044c5f0c07
+data/Split_smol/train/Actinic keratosis/ISIC_0028558.jpg,Actinic keratosis,train,33,train,600,450,9a9b7a83a30db6d6ced3317d50f8e95c
+data/Split_smol/train/Actinic keratosis/ISIC_0028619.jpg,Actinic keratosis,train,34,train,600,450,d1dc5364522481963bcd1580bb142dd7
+data/Split_smol/train/Actinic keratosis/ISIC_0028854.jpg,Actinic keratosis,train,35,train,600,450,4ccf2a3b4649267b12f374223eda78cb
+data/Split_smol/train/Actinic keratosis/ISIC_0028941.jpg,Actinic keratosis,train,36,train,600,450,9305035f28a95b54fab7356be40f5cfb
+data/Split_smol/train/Actinic keratosis/ISIC_0028990.jpg,Actinic keratosis,train,37,train,600,450,a14a6dc4bd9cc9668d5d3eb399864e88
+data/Split_smol/train/Actinic keratosis/ISIC_0029041.jpg,Actinic keratosis,val,683,train,600,450,0dd0ca7d0affce69c87a530cb4549a7a
+data/Split_smol/train/Actinic keratosis/ISIC_0029133.jpg,Actinic keratosis,train,38,train,600,450,00da4f025fd82818eff406746115c841
+data/Split_smol/train/Actinic keratosis/ISIC_0029141.jpg,Actinic keratosis,test,39,train,600,450,2c3a04ea5d62801b9d73b456aaaa50b7
+data/Split_smol/train/Actinic keratosis/ISIC_0029309.jpg,Actinic keratosis,train,40,train,600,450,bd9753212d1026342f594956e2d69bce
+data/Split_smol/train/Actinic keratosis/ISIC_0029460.jpg,Actinic keratosis,train,41,train,600,450,de7871d741aeb26ccad1207bf7c7f16f
+data/Split_smol/train/Actinic keratosis/ISIC_0029500.jpg,Actinic keratosis,val,42,train,600,450,8b1d017f3b6f15e2db9b6eaa5f7d1959
+data/Split_smol/train/Actinic keratosis/ISIC_0029659.jpg,Actinic keratosis,train,43,train,600,450,f7be4d36dfc922da944ebb7334a88d99
+data/Split_smol/train/Actinic keratosis/ISIC_0029713.jpg,Actinic keratosis,test,44,train,600,450,a71fe5a788f3bda260aefcfba95f398e
+data/Split_smol/train/Actinic keratosis/ISIC_0029827.jpg,Actinic keratosis,val,45,train,600,450,e1e0e6f933ef6f513dfe86265bc5e9e6
+data/Split_smol/train/Actinic keratosis/ISIC_0029830.jpg,Actinic keratosis,train,46,train,600,450,428e0415e833d7f6d1c16daa81270fe8
+data/Split_smol/train/Actinic keratosis/ISIC_0029840.jpg,Actinic keratosis,test,47,train,600,450,171f8245a7bfc813f74989ef18ffd705
+data/Split_smol/train/Actinic keratosis/ISIC_0029900.jpg,Actinic keratosis,test,48,train,600,450,f1aacecacb2c6d50eeb9a80dc7276bff
+data/Split_smol/train/Actinic keratosis/ISIC_0029930.jpg,Actinic keratosis,train,49,train,600,450,bee31fffef2b53c61eb7a3e4731342e3
+data/Split_smol/train/Actinic keratosis/ISIC_0030133.jpg,Actinic keratosis,train,50,train,600,450,6aadcd217aa54030f358a33b70c9166e
+data/Split_smol/train/Actinic keratosis/ISIC_0030142.jpg,Actinic keratosis,test,51,train,600,450,d58d9765ec85318e3a4defb85bc1dc03
+data/Split_smol/train/Actinic keratosis/ISIC_0030344.jpg,Actinic keratosis,train,52,train,600,450,9270d4f83c9b809789dd5a86003b4535
+data/Split_smol/train/Actinic keratosis/ISIC_0030408.jpg,Actinic keratosis,test,53,train,600,450,2b21f6adbd4a2a6481fcfc9d9a7ee26f
+data/Split_smol/train/Actinic keratosis/ISIC_0030463.jpg,Actinic keratosis,train,54,train,600,450,5dd80e0ed38000a42183685a209e6100
+data/Split_smol/train/Actinic keratosis/ISIC_0030655.jpg,Actinic keratosis,train,55,train,600,450,be6a885171be7b8dbecca5da7498764e
+data/Split_smol/train/Actinic keratosis/ISIC_0030730.jpg,Actinic keratosis,train,56,train,600,450,8a2f039e667115b3c7da9006842b58a2
+data/Split_smol/train/Actinic keratosis/ISIC_0030825.jpg,Actinic keratosis,train,57,train,600,450,834069bab552dc6832c1b513ef43bd05
+data/Split_smol/train/Actinic keratosis/ISIC_0030877.jpg,Actinic keratosis,train,58,train,600,450,7e77bc57d3e234fd87929089d8184f6b
+data/Split_smol/train/Actinic keratosis/ISIC_0031040.jpg,Actinic keratosis,val,683,train,600,450,c38eb491fa5ae5c78acf27dbd4d3e37d
+data/Split_smol/train/Actinic keratosis/ISIC_0031108.jpg,Actinic keratosis,val,59,train,600,450,672e01d6a429e894874742eb9d1fd62d
+data/Split_smol/train/Actinic keratosis/ISIC_0031228.jpg,Actinic keratosis,train,60,train,600,450,c6138666beec36d669aa0177a282ad56
+data/Split_smol/train/Actinic keratosis/ISIC_0031292.jpg,Actinic keratosis,test,61,train,600,450,16ecfb488e2a8cc06130650eb8f6e721
+data/Split_smol/train/Actinic keratosis/ISIC_0031335.jpg,Actinic keratosis,train,62,train,600,450,1583b5cf1d45f4b9163618362e823fba
+data/Split_smol/train/Actinic keratosis/ISIC_0031381.jpg,Actinic keratosis,train,63,train,600,450,64d5ef0a2c28430b11214ca38d0f8f71
+data/Split_smol/train/Actinic keratosis/ISIC_0031430.jpg,Actinic keratosis,val,64,train,600,450,70138c90855fdb5753e60d2ee09a75ac
+data/Split_smol/train/Actinic keratosis/ISIC_0031506.jpg,Actinic keratosis,train,65,train,600,450,6a90b596ad7d0ad8f42158584b14a202
+data/Split_smol/train/Actinic keratosis/ISIC_0031922.jpg,Actinic keratosis,train,66,train,600,450,c890dea1593fd3e68af4e1b1fe95800e
+data/Split_smol/train/Actinic keratosis/ISIC_0032135.jpg,Actinic keratosis,train,67,train,600,450,c63ee39c3749c8da45ec5ada2b2ddf57
+data/Split_smol/train/Atopic Dermatitis/1_14.jpg,Atopic Dermatitis,train,68,train,294,222,04ee99c7e4988cb71413c868d215fbe0
+data/Split_smol/train/Atopic Dermatitis/1_15.jpg,Atopic Dermatitis,val,69,train,294,222,10a63d3a2c23f91ee6a929e28b4c50ae
+data/Split_smol/train/Atopic Dermatitis/1_16.jpg,Atopic Dermatitis,train,70,train,294,222,989acfbd9b54552537c518a24079ef92
+data/Split_smol/train/Atopic Dermatitis/1_17.jpg,Atopic Dermatitis,train,71,train,294,222,da23075497033c33918824f8c7bc1587
+data/Split_smol/train/Atopic Dermatitis/1_18.jpg,Atopic Dermatitis,train,72,train,294,222,9b8b0dc739fc30cde04ffcb94caa7aee
+data/Split_smol/train/Atopic Dermatitis/1_19.jpg,Atopic Dermatitis,val,73,train,294,222,b895d9767884ca3f230d49a2eb674324
+data/Split_smol/train/Atopic Dermatitis/1_20.jpg,Atopic Dermatitis,train,74,train,294,222,6544d89fbac5a064033408c1236746b7
+data/Split_smol/train/Atopic Dermatitis/1_21.jpg,Atopic Dermatitis,train,75,train,294,222,1ba95cf7fdf26970e44353efcf28480c
+data/Split_smol/train/Atopic Dermatitis/1_22.jpg,Atopic Dermatitis,val,76,train,294,222,ec52d60c2c841942452ae34780ef65b1
+data/Split_smol/train/Atopic Dermatitis/1_23.jpg,Atopic Dermatitis,train,77,train,294,222,cc4d853b5d76c422712e2a21bbb419f4
+data/Split_smol/train/Atopic Dermatitis/1_24.jpg,Atopic Dermatitis,train,78,train,294,222,6e6b759f990f927245f0294494cc21d1
+data/Split_smol/train/Atopic Dermatitis/1_25.jpg,Atopic Dermatitis,train,79,train,294,222,24a6aaec61bf9d24a9e5b345c522cf86
+data/Split_smol/train/Atopic Dermatitis/1_26.jpg,Atopic Dermatitis,train,80,train,294,222,c83bcd23901d3ae6b3f77695346cd501
+data/Split_smol/train/Atopic Dermatitis/1_27.jpg,Atopic Dermatitis,test,81,train,294,222,7e9b2e82712de1b96472fbffa5a40c28
+data/Split_smol/train/Atopic Dermatitis/1_29.jpg,Atopic Dermatitis,train,82,train,294,222,2ca80cc07f77ed10eda18eadc8b3b96e
+data/Split_smol/train/Atopic Dermatitis/1_30.jpg,Atopic Dermatitis,val,83,train,294,222,c6eafa63bd4522a98f6d976120bb385d
+data/Split_smol/train/Atopic Dermatitis/1_31.jpg,Atopic Dermatitis,train,84,train,294,222,9ef7f6331f9e6d9d8ec1b15bed3be53d
+data/Split_smol/train/Atopic Dermatitis/1_32.jpg,Atopic Dermatitis,train,85,train,294,222,b6a80fcd3b7974789bf6c39143645f17
+data/Split_smol/train/Atopic Dermatitis/1_35.jpg,Atopic Dermatitis,train,86,train,294,222,236502bee01bdb65d21a1b2f18cf2513
+data/Split_smol/train/Atopic Dermatitis/1_36.jpg,Atopic Dermatitis,train,87,train,294,222,2f339580c09f4b963f52d19124d80e29
+data/Split_smol/train/Atopic Dermatitis/1_39.jpg,Atopic Dermatitis,train,88,train,294,222,f522cc46ea5f8f668045d20ae0936528
+data/Split_smol/train/Atopic Dermatitis/1_41.jpg,Atopic Dermatitis,train,89,train,294,222,94fc9a1bacf792673f43c3fdbfecf2b5
+data/Split_smol/train/Atopic Dermatitis/1_42.jpg,Atopic Dermatitis,val,90,train,294,222,a06345b02935b57ff947807b3edb36cb
+data/Split_smol/train/Atopic Dermatitis/1_43.jpg,Atopic Dermatitis,train,98,train,294,222,b5be87d334222d2ef6885725b07e784f
+data/Split_smol/train/Atopic Dermatitis/1_44.jpg,Atopic Dermatitis,train,91,train,294,222,5cc2ba27b5feccea7c2239a93500ef73
+data/Split_smol/train/Atopic Dermatitis/1_45.jpg,Atopic Dermatitis,train,92,train,294,222,7860a8c7b0944adfe3ef971298943cfe
+data/Split_smol/train/Atopic Dermatitis/1_46.jpg,Atopic Dermatitis,train,93,train,294,222,4318656debf2b09f9d27c0c06686cdbc
+data/Split_smol/train/Atopic Dermatitis/1_47.jpg,Atopic Dermatitis,train,94,train,294,222,854243588861f472cda159e5e921ecb1
+data/Split_smol/train/Atopic Dermatitis/1_48.jpg,Atopic Dermatitis,train,95,train,294,222,30495f4650f1828d225acc975b8cd820
+data/Split_smol/train/Atopic Dermatitis/1_49.jpg,Atopic Dermatitis,test,96,train,294,222,34006bf88d9fcb17bf25f7c44aec37fb
+data/Split_smol/train/Atopic Dermatitis/1_52.jpg,Atopic Dermatitis,train,97,train,294,222,42cda3b6b41c83d630214c159a45f312
+data/Split_smol/train/Atopic Dermatitis/1_53.jpg,Atopic Dermatitis,train,98,train,294,222,c256709c48ccd5c46da7f1001665b6f0
+data/Split_smol/train/Atopic Dermatitis/1_55.jpg,Atopic Dermatitis,train,99,train,294,222,7daa6f5eb86fcb32a36e6f343607b916
+data/Split_smol/train/Atopic Dermatitis/1_57.jpg,Atopic Dermatitis,train,100,train,294,222,fe6e0ee5e2af9506e286295768b2e593
+data/Split_smol/train/Atopic Dermatitis/1_58.jpg,Atopic Dermatitis,train,101,train,294,222,1c27946e2de3e956164a6fc22bd900a2
+data/Split_smol/train/Atopic Dermatitis/1_59.jpg,Atopic Dermatitis,val,102,train,294,222,0348bd16f839cc7be36197684e87c814
+data/Split_smol/train/Atopic Dermatitis/1_60.jpg,Atopic Dermatitis,val,102,train,294,222,3d70debecc650b06d2eda19cea5065fa
+data/Split_smol/train/Atopic Dermatitis/1_62.jpg,Atopic Dermatitis,train,103,train,294,222,fc9e6cc4140bed2752f4351f765722b7
+data/Split_smol/train/Atopic Dermatitis/1_63.jpg,Atopic Dermatitis,train,104,train,294,222,888c2e1e8e2fc2a4b8f5af929fb77182
+data/Split_smol/train/Atopic Dermatitis/1_64.jpg,Atopic Dermatitis,test,105,train,294,222,fb59e4d09965feae37fd4154f3267a44
+data/Split_smol/train/Atopic Dermatitis/1_66.jpg,Atopic Dermatitis,test,106,train,294,222,b782a994e574d71bf7afc113008172d7
+data/Split_smol/train/Atopic Dermatitis/1_67.jpg,Atopic Dermatitis,test,107,train,294,222,d6b6f9e8175fb3e91fe5ea303f1abd1b
+data/Split_smol/train/Atopic Dermatitis/1_68.jpg,Atopic Dermatitis,train,108,train,294,222,41ca7c2df1914e361d8216e812a716f6
+data/Split_smol/train/Atopic Dermatitis/1_69.jpg,Atopic Dermatitis,train,109,train,294,222,aa551049cfa2b42ff57683d10e9f8d68
+data/Split_smol/train/Atopic Dermatitis/1_71.jpg,Atopic Dermatitis,train,110,train,294,222,a286db3f0306f80f674432eb6b4e4bc5
+data/Split_smol/train/Atopic Dermatitis/1_73.jpg,Atopic Dermatitis,val,111,train,294,222,5732ea5780669c86926d6f0c55d0da2a
+data/Split_smol/train/Atopic Dermatitis/1_74.jpg,Atopic Dermatitis,test,112,train,294,222,111c326eee9bf98a8ce13156b4d955e4
+data/Split_smol/train/Atopic Dermatitis/1_76.jpg,Atopic Dermatitis,train,113,train,294,222,dac7b76f8259a786bb688a5e7b589113
+data/Split_smol/train/Atopic Dermatitis/1_77.jpg,Atopic Dermatitis,test,114,train,294,222,683a9046d3ace7c264d706b7b8c47686
+data/Split_smol/train/Atopic Dermatitis/1_78.jpg,Atopic Dermatitis,train,115,train,294,222,d41ac999942786e6372adea673015646
+data/Split_smol/train/Atopic Dermatitis/1_79.jpg,Atopic Dermatitis,val,116,train,294,222,0b3e37db0fd495aef15678deaec7e143
+data/Split_smol/train/Atopic Dermatitis/1_80.jpg,Atopic Dermatitis,train,117,train,294,222,221a0ce8c53e3ebc61ed2a0fcd3de4e3
+data/Split_smol/train/Atopic Dermatitis/1_81.jpg,Atopic Dermatitis,train,118,train,294,222,4312d84f36d45ba9fd21018c74cad79f
+data/Split_smol/train/Atopic Dermatitis/1_82.jpg,Atopic Dermatitis,train,119,train,294,222,514a20c1377f7d980a32aeda9bed5ae0
+data/Split_smol/train/Atopic Dermatitis/1_83.jpg,Atopic Dermatitis,train,120,train,294,222,ae25c47a37770900a632f69aa612a5f0
+data/Split_smol/train/Atopic Dermatitis/1_84.jpg,Atopic Dermatitis,train,121,train,294,222,28eb2d41b8de937c956689e2085ad0aa
+data/Split_smol/train/Atopic Dermatitis/2_0.jpg,Atopic Dermatitis,train,122,train,294,222,1b85d32c3178935e4fc8d8ca3edf9391
+data/Split_smol/train/Atopic Dermatitis/2_1.jpg,Atopic Dermatitis,train,123,train,294,222,a2a20e55f1fdaf6700f142a9bd459817
+data/Split_smol/train/Atopic Dermatitis/2_10.jpg,Atopic Dermatitis,train,124,train,294,222,e128877bb0a799ac7a89cdc13f5b66f0
+data/Split_smol/train/Atopic Dermatitis/2_11.jpg,Atopic Dermatitis,train,125,train,294,222,aa72b4d87ec2bec76195e63f319d9b8d
+data/Split_smol/train/Atopic Dermatitis/2_12.jpg,Atopic Dermatitis,train,126,train,294,222,fbd2b43596a15d9a3eb2ae0380fa3658
+data/Split_smol/train/Atopic Dermatitis/2_13.jpg,Atopic Dermatitis,train,127,train,294,222,394430cb3a58f25834ec62bba5882bce
+data/Split_smol/train/Atopic Dermatitis/2_15.jpg,Atopic Dermatitis,train,128,train,294,222,bfd1b17ed41e1f3f603a20a20775af1f
+data/Split_smol/train/Atopic Dermatitis/2_17.jpg,Atopic Dermatitis,val,129,train,294,222,c7a63a32e55f8c11da6a3563e774e521
+data/Split_smol/train/Atopic Dermatitis/2_18.jpg,Atopic Dermatitis,val,130,train,294,222,2cd29197d40b0cf376d028530696febf
+data/Split_smol/train/Atopic Dermatitis/2_19.jpg,Atopic Dermatitis,train,131,train,294,222,90da8eb2649665e0fea21607a93bb5d1
+data/Split_smol/train/Atopic Dermatitis/2_2.jpg,Atopic Dermatitis,train,132,train,294,222,8ec2834bbd2ff01fd6be358d4b5fcd5d
+data/Split_smol/train/Atopic Dermatitis/2_20.jpg,Atopic Dermatitis,train,133,train,294,222,f9b780ca54b35fca41f98fe6ae5fe9e4
+data/Split_smol/train/Atopic Dermatitis/2_21.jpg,Atopic Dermatitis,train,134,train,294,222,7ad0a64c2d2e4307955a0dbfdc7f8035
+data/Split_smol/train/Atopic Dermatitis/2_22.jpg,Atopic Dermatitis,test,135,train,294,222,060b6815abb6d5a199bc8d84739c4dc4
+data/Split_smol/train/Atopic Dermatitis/2_23.jpg,Atopic Dermatitis,train,136,train,294,222,555afae87f0288dbef0f33c858def78e
+data/Split_smol/train/Atopic Dermatitis/2_24.jpg,Atopic Dermatitis,train,137,train,294,222,92d3d260ca9c2f70e5c62e06bd3dda57
+data/Split_smol/train/Atopic Dermatitis/2_25.jpg,Atopic Dermatitis,val,138,train,294,222,a7087153f5d24fef1a81c00a896c21c4
+data/Split_smol/train/Atopic Dermatitis/2_27.jpg,Atopic Dermatitis,test,139,train,294,222,bb0668763d1b1c4b56d16f9446245512
+data/Split_smol/train/Atopic Dermatitis/2_4.jpg,Atopic Dermatitis,test,140,train,294,222,8683fed94887fac9af16f2aa5012fb14
+data/Split_smol/train/Atopic Dermatitis/2_5.jpg,Atopic Dermatitis,test,141,train,294,222,95cf1c293e6ca47731b46811777a9f61
+data/Split_smol/train/Atopic Dermatitis/2_6.jpg,Atopic Dermatitis,train,142,train,294,222,c55f9b25b0e966fbe3e2458352605c06
+data/Split_smol/train/Atopic Dermatitis/2_7.jpg,Atopic Dermatitis,test,143,train,294,222,e4dc55eac0d6893a08805857bd258bc2
+data/Split_smol/train/Atopic Dermatitis/2_8.jpg,Atopic Dermatitis,train,144,train,294,222,8916fc814a298588a5184ff89efa2640
+data/Split_smol/train/Atopic Dermatitis/2_9.jpg,Atopic Dermatitis,train,145,train,294,222,a8fd015d6d00d71b873a58d6d3de56f4
+data/Split_smol/train/Benign keratosis/ISIC_0014567_downsampled.jpg,Benign keratosis,train,146,train,1024,764,6189eb99bba7f97107ca0d494231709f
+data/Split_smol/train/Benign keratosis/ISIC_0014568_downsampled.jpg,Benign keratosis,train,147,train,1024,764,b2b0cce36af038ac67c9367c178cb225
+data/Split_smol/train/Benign keratosis/ISIC_0014569_downsampled.jpg,Benign keratosis,train,148,train,1024,764,f8a1a3097519b99b38c5ef184745e6f5
+data/Split_smol/train/Benign keratosis/ISIC_0014571_downsampled.jpg,Benign keratosis,test,149,train,1024,764,6b2b793f57a06b2d5dd0f069651db4c3
+data/Split_smol/train/Benign keratosis/ISIC_0014572_downsampled.jpg,Benign keratosis,train,150,train,1024,764,768197fccac7dcc799390ce68ba6aa31
+data/Split_smol/train/Benign keratosis/ISIC_0014573_downsampled.jpg,Benign keratosis,test,151,train,1024,764,36a8f3d1484763baad284f19148303d8
+data/Split_smol/train/Benign keratosis/ISIC_0014574_downsampled.jpg,Benign keratosis,test,152,train,1024,764,a6b856d1489f5240fcc48133e4fdbf52
+data/Split_smol/train/Benign keratosis/ISIC_0014575_downsampled.jpg,Benign keratosis,test,152,train,1024,764,72f3c99c59111b1f020c3d1c93758d88
+data/Split_smol/train/Benign keratosis/ISIC_0014576_downsampled.jpg,Benign keratosis,train,153,train,1024,764,7d4780dadf2716ab402c27c7ce6310ed
+data/Split_smol/train/Benign keratosis/ISIC_0014577_downsampled.jpg,Benign keratosis,train,154,train,1024,764,9c1604288b307fe968f076d58cae4ef0
+data/Split_smol/train/Benign keratosis/ISIC_0014578_downsampled.jpg,Benign keratosis,train,155,train,1024,764,e77e0e9f643dea6798d89cf531024567
+data/Split_smol/train/Benign keratosis/ISIC_0014581_downsampled.jpg,Benign keratosis,val,156,train,1024,764,33ce4c2414fd31ddbd782aae9a15f4ce
+data/Split_smol/train/Benign keratosis/ISIC_0014585_downsampled.jpg,Benign keratosis,train,157,train,1024,682,a52631ba6dcda1bbcfb91d4891975a93
+data/Split_smol/train/Benign keratosis/ISIC_0014586_downsampled.jpg,Benign keratosis,train,158,train,1024,682,a93ea6af146c4356922a40a1925eb5e1
+data/Split_smol/train/Benign keratosis/ISIC_0014587_downsampled.jpg,Benign keratosis,test,159,train,1024,764,c4a340b544d884e58680aec60eab14e4
+data/Split_smol/train/Benign keratosis/ISIC_0014588_downsampled.jpg,Benign keratosis,val,160,train,1024,764,056b849cd1bbfd7b78805583912aa0ca
+data/Split_smol/train/Benign keratosis/ISIC_0014589_downsampled.jpg,Benign keratosis,train,161,train,1024,764,c4d79a1b9c73f03e0b4e73fdd2183490
+data/Split_smol/train/Benign keratosis/ISIC_0014592_downsampled.jpg,Benign keratosis,train,162,train,1024,764,603f0ba8baefa7ae1307db706897c017
+data/Split_smol/train/Benign keratosis/ISIC_0014593_downsampled.jpg,Benign keratosis,train,163,train,1024,764,ec321949b4d56b0460e3167fd9549282
+data/Split_smol/train/Benign keratosis/ISIC_0014594_downsampled.jpg,Benign keratosis,train,164,train,1024,764,ce94958ed3dfd35363191f159ac09bab
+data/Split_smol/train/Benign keratosis/ISIC_0014595_downsampled.jpg,Benign keratosis,val,165,train,1024,764,9d16b5b07a5e05bd7e9c7b5376c8a498
+data/Split_smol/train/Benign keratosis/ISIC_0014596_downsampled.jpg,Benign keratosis,train,166,train,1024,764,3e3c050e36d7640df088bfafed37395f
+data/Split_smol/train/Benign keratosis/ISIC_0014597_downsampled.jpg,Benign keratosis,train,167,train,1024,764,1c36954092599f6a1a2ab7c85f5c35aa
+data/Split_smol/train/Benign keratosis/ISIC_0014598_downsampled.jpg,Benign keratosis,train,168,train,1024,764,20d732a2fea69537161489b9ee562864
+data/Split_smol/train/Benign keratosis/ISIC_0014599_downsampled.jpg,Benign keratosis,val,169,train,1024,764,a2ba1c67ea83d6b638e8fed3a173a384
+data/Split_smol/train/Benign keratosis/ISIC_0014600_downsampled.jpg,Benign keratosis,train,170,train,1024,764,79956efca4a09a91f6485dfb5ba05368
+data/Split_smol/train/Benign keratosis/ISIC_0014601_downsampled.jpg,Benign keratosis,train,171,train,1024,764,f7da54734a398d42d33ac319c66f318c
+data/Split_smol/train/Benign keratosis/ISIC_0014602_downsampled.jpg,Benign keratosis,train,172,train,1024,764,86c0cf870c2f01ee904dd31e418bad26
+data/Split_smol/train/Benign keratosis/ISIC_0014606_downsampled.jpg,Benign keratosis,train,173,train,1024,764,f49ed5c53fe2b34f7247f1497398590e
+data/Split_smol/train/Benign keratosis/ISIC_0014607_downsampled.jpg,Benign keratosis,train,174,train,1024,764,47f225a54d894d776bc7cf5c58b363ce
+data/Split_smol/train/Benign keratosis/ISIC_0014608_downsampled.jpg,Benign keratosis,test,175,train,1024,764,3beda91f8def0f7e7186161a74a5048d
+data/Split_smol/train/Benign keratosis/ISIC_0014610_downsampled.jpg,Benign keratosis,train,176,train,1024,764,80bec7294df121d27dc7a07abf667ddc
+data/Split_smol/train/Benign keratosis/ISIC_0014611_downsampled.jpg,Benign keratosis,train,177,train,1024,764,73a414b66a6ad1b70ea41d222e91dbb6
+data/Split_smol/train/Benign keratosis/ISIC_0014612_downsampled.jpg,Benign keratosis,test,178,train,1024,764,60c53af073e6dd154fd85dd607fc5dbc
+data/Split_smol/train/Benign keratosis/ISIC_0014615_downsampled.jpg,Benign keratosis,train,179,train,1024,764,5033345135b4e472467246f2bdc9d35a
+data/Split_smol/train/Benign keratosis/ISIC_0014616_downsampled.jpg,Benign keratosis,train,180,train,1024,764,24ad31c6495a88bcaabb582bce686f7a
+data/Split_smol/train/Benign keratosis/ISIC_0014618_downsampled.jpg,Benign keratosis,train,181,train,1024,764,5d2bf6afac5227dab9ebbd5685054c67
+data/Split_smol/train/Benign keratosis/ISIC_0014620_downsampled.jpg,Benign keratosis,test,182,train,1024,764,4691b65e945ab1ab032f906e5a713234
+data/Split_smol/train/Benign keratosis/ISIC_0014623_downsampled.jpg,Benign keratosis,train,183,train,1024,764,555e1327c4726956e58a5b8904e2a477
+data/Split_smol/train/Benign keratosis/ISIC_0014624_downsampled.jpg,Benign keratosis,train,184,train,1024,764,f302b8447ab2b2c941c5d974ef73da37
+data/Split_smol/train/Benign keratosis/ISIC_0014625_downsampled.jpg,Benign keratosis,train,185,train,1024,764,7c9f42a8f34b9897e7684118cb872405
+data/Split_smol/train/Benign keratosis/ISIC_0014626_downsampled.jpg,Benign keratosis,test,186,train,1024,764,ecabc63ee9c93241aaa2aed4e822f4c7
+data/Split_smol/train/Benign keratosis/ISIC_0014628_downsampled.jpg,Benign keratosis,val,187,train,1024,764,663903b0eef239d29513f319f03fd9fd
+data/Split_smol/train/Benign keratosis/ISIC_0014629_downsampled.jpg,Benign keratosis,train,188,train,1024,764,429719e5f8283ef847762709b2d4513c
+data/Split_smol/train/Benign keratosis/ISIC_0014630_downsampled.jpg,Benign keratosis,test,189,train,1024,764,7e6a57e3488ee058af4a7692aa87cb20
+data/Split_smol/train/Benign keratosis/ISIC_0014631_downsampled.jpg,Benign keratosis,train,190,train,1024,764,639669cbdedab01e84781a1a48442594
+data/Split_smol/train/Benign keratosis/ISIC_0014632_downsampled.jpg,Benign keratosis,train,191,train,1024,764,980f02975ad479bc28197ff1d7aaf81d
+data/Split_smol/train/Benign keratosis/ISIC_0014634_downsampled.jpg,Benign keratosis,val,192,train,1024,764,91415bbf2d23a42f47f596f50bfe8d12
+data/Split_smol/train/Benign keratosis/ISIC_0014635_downsampled.jpg,Benign keratosis,val,193,train,1024,764,ab29b24ad8f8c7f70f464c9b24365c1a
+data/Split_smol/train/Benign keratosis/ISIC_0014636_downsampled.jpg,Benign keratosis,train,194,train,1024,764,b65bf3a793ef79f08eb77d432b6557a4
+data/Split_smol/train/Benign keratosis/ISIC_0014637_downsampled.jpg,Benign keratosis,train,195,train,1024,764,447571079f9d734dee825a62a9cf520b
+data/Split_smol/train/Benign keratosis/ISIC_0014638_downsampled.jpg,Benign keratosis,test,196,train,1024,764,31593eb9709925ffb0f6fb2daa92b96c
+data/Split_smol/train/Benign keratosis/ISIC_0014639_downsampled.jpg,Benign keratosis,val,197,train,1024,764,b746870a06a114bb2b893c6a26162c83
+data/Split_smol/train/Benign keratosis/ISIC_0014640_downsampled.jpg,Benign keratosis,train,198,train,1024,764,7378b31a717dfa6584ad0af0908d7495
+data/Split_smol/train/Benign keratosis/ISIC_0014642_downsampled.jpg,Benign keratosis,train,199,train,1024,764,525a573976c83cd0f509cb5861fa0b67
+data/Split_smol/train/Benign keratosis/ISIC_0014643_downsampled.jpg,Benign keratosis,train,200,train,1024,764,80e1529114e5713be1c8c410b8dd1d7d
+data/Split_smol/train/Benign keratosis/ISIC_0014644_downsampled.jpg,Benign keratosis,train,201,train,1024,682,26bbb287cddde02cc683a43f1bf970b6
+data/Split_smol/train/Benign keratosis/ISIC_0014646_downsampled.jpg,Benign keratosis,train,202,train,1024,764,81a41baadb21ef005e0eb9656e8eecf4
+data/Split_smol/train/Benign keratosis/ISIC_0014647_downsampled.jpg,Benign keratosis,val,203,train,1024,764,249907ce723facb31317dcf4e10433c3
+data/Split_smol/train/Benign keratosis/ISIC_0014648_downsampled.jpg,Benign keratosis,test,204,train,1024,764,0f4d15ade5b59ca8ab873ff32b22626b
+data/Split_smol/train/Benign keratosis/ISIC_0014650_downsampled.jpg,Benign keratosis,train,205,train,1024,764,8a497bf03eb29b5cb36a0e1aa25e5a62
+data/Split_smol/train/Benign keratosis/ISIC_0014652_downsampled.jpg,Benign keratosis,train,206,train,1024,764,0ff12dcbfe9333260752e179e2dfa99d
+data/Split_smol/train/Benign keratosis/ISIC_0014654_downsampled.jpg,Benign keratosis,train,207,train,1024,764,b269c3b37cf3b4ab29c265d03944ce22
+data/Split_smol/train/Benign keratosis/ISIC_0014711_downsampled.jpg,Benign keratosis,train,208,train,1024,681,06f395c402f46907e8c750610735dcba
+data/Split_smol/train/Benign keratosis/ISIC_0014712_downsampled.jpg,Benign keratosis,train,209,train,1024,683,70a37a584b8c1283bcf47bbf27fe4cff
+data/Split_smol/train/Benign keratosis/ISIC_0014723_downsampled.jpg,Benign keratosis,train,210,train,1024,679,77fd071b5005928657573a91f873ae78
+data/Split_smol/train/Benign keratosis/ISIC_0014770_downsampled.jpg,Benign keratosis,train,211,train,1024,671,1f304c3cabf24ed6d9038fc96aba7609
+data/Split_smol/train/Benign keratosis/ISIC_0014793_downsampled.jpg,Benign keratosis,train,212,train,1024,686,14ffa966b5b7d3487d70a6127c4c9d54
+data/Split_smol/train/Benign keratosis/ISIC_0014804_downsampled.jpg,Benign keratosis,train,213,train,1024,685,805704283c83a1b8e427bf5734b57142
+data/Split_smol/train/Benign keratosis/ISIC_0014806_downsampled.jpg,Benign keratosis,test,214,train,1024,681,13e6ba7514d256e8865136d1fde56ff8
+data/Split_smol/train/Benign keratosis/ISIC_0014811_downsampled.jpg,Benign keratosis,train,215,train,1024,684,9f3ea9345de411e1df75dd43a0867c74
+data/Split_smol/train/Benign keratosis/ISIC_0014819_downsampled.jpg,Benign keratosis,test,216,train,1024,683,b2168958be8fed5b8b7988e75a37d1fc
+data/Split_smol/train/Benign keratosis/ISIC_0014823_downsampled.jpg,Benign keratosis,train,217,train,1024,686,96b18afd27d3814dd37fd3589dd26c0e
+data/Split_smol/train/Benign keratosis/ISIC_0014831_downsampled.jpg,Benign keratosis,train,218,train,1024,681,29c6424b783ab842b5b336dcaae94ede
+data/Split_smol/train/Benign keratosis/ISIC_0015006_downsampled.jpg,Benign keratosis,train,219,train,1024,681,e3134c962f439f9d8156712278b0c5f7
+data/Split_smol/train/Benign keratosis/ISIC_0015032_downsampled.jpg,Benign keratosis,train,220,train,1024,680,df1a5390dde6c419b090dbc72352dcf7
+data/Split_smol/train/Benign keratosis/ISIC_0015044_downsampled.jpg,Benign keratosis,train,221,train,1024,683,92c2c1cc81f659e10599a1c7455b3ead
+data/Split_smol/train/Benign keratosis/ISIC_0015062_downsampled.jpg,Benign keratosis,train,222,train,1024,679,aa87ee3c5661661de1090cf258f3767e
+data/Split_smol/train/Benign keratosis/ISIC_0015112_downsampled.jpg,Benign keratosis,train,223,train,1024,682,4abced0754c2750b6bf134f52fd6a941
+data/Split_smol/train/Benign keratosis/ISIC_0015113_downsampled.jpg,Benign keratosis,train,224,train,1024,680,161d2e4b406343f70625bfde1dbbaa87
+data/Split_smol/train/Dermatofibroma/ISIC_0024318.jpg,Dermatofibroma,train,225,train,600,450,47a378062dac94b3b4a79f60e3574271
+data/Split_smol/train/Dermatofibroma/ISIC_0024386.jpg,Dermatofibroma,val,226,train,600,450,19d4ceb1207da6b9637d9e123c193ceb
+data/Split_smol/train/Dermatofibroma/ISIC_0024396.jpg,Dermatofibroma,train,227,train,600,450,fda54d671f02389278976f3c3d92ddcc
+data/Split_smol/train/Dermatofibroma/ISIC_0024553.jpg,Dermatofibroma,train,228,train,600,450,3658dab0b65394555f3a028d2aff1c2d
+data/Split_smol/train/Dermatofibroma/ISIC_0024845.jpg,Dermatofibroma,train,229,train,600,450,9d6d2840661b7fc47f5583dcdd4ec020
+data/Split_smol/train/Dermatofibroma/ISIC_0025223.jpg,Dermatofibroma,test,230,train,600,450,62bff1cb8c7242a9bf4e0674bd43b289
+data/Split_smol/train/Dermatofibroma/ISIC_0025302.jpg,Dermatofibroma,train,231,train,600,450,cc048a04023823c6d8049602bfa57504
+data/Split_smol/train/Dermatofibroma/ISIC_0025314.jpg,Dermatofibroma,train,232,train,600,450,bad23589a4fc3c4734114d46aaff364b
+data/Split_smol/train/Dermatofibroma/ISIC_0025373.jpg,Dermatofibroma,train,233,train,600,450,bea8f2e30ca979c26ff81b5ac7d2748e
+data/Split_smol/train/Dermatofibroma/ISIC_0025504.jpg,Dermatofibroma,train,234,train,600,450,a4bca3de718f226e702ab18b5b3eb901
+data/Split_smol/train/Dermatofibroma/ISIC_0025594.jpg,Dermatofibroma,train,235,train,600,450,2514984889847f09c9349749a465e3cc
+data/Split_smol/train/Dermatofibroma/ISIC_0025622.jpg,Dermatofibroma,train,717,train,600,450,538728466f2f59b30991052f65fc47c6
+data/Split_smol/train/Dermatofibroma/ISIC_0025668.jpg,Dermatofibroma,val,236,train,600,450,ecaa053a1444146bd8448eef7257f0ff
+data/Split_smol/train/Dermatofibroma/ISIC_0025771.jpg,Dermatofibroma,train,237,train,600,450,5247954e8a318043f79ebb42745522f2
+data/Split_smol/train/Dermatofibroma/ISIC_0025903.jpg,Dermatofibroma,train,238,train,600,450,ff5e9c97c57cabbd24b9adc8ed5a3e75
+data/Split_smol/train/Dermatofibroma/ISIC_0025911.jpg,Dermatofibroma,train,239,train,600,450,f5182e01c5ce12611f09dbfa679297b7
+data/Split_smol/train/Dermatofibroma/ISIC_0025954.jpg,Dermatofibroma,train,240,train,600,450,3bf82ec5ae051b16963d9d05ce56c665
+data/Split_smol/train/Dermatofibroma/ISIC_0025980.jpg,Dermatofibroma,train,241,train,600,450,8241cb92bfe1e00f9a0a37ca6696578d
+data/Split_smol/train/Dermatofibroma/ISIC_0026417.jpg,Dermatofibroma,train,242,train,600,450,77b78747385c0eb5deca5b7b30031340
+data/Split_smol/train/Dermatofibroma/ISIC_0026471.jpg,Dermatofibroma,val,243,train,600,450,90dd553d4e0af9995ece2e0bbace3381
+data/Split_smol/train/Dermatofibroma/ISIC_0026629.jpg,Dermatofibroma,train,244,train,600,450,7f5fa10d9d0397a4faa2f6be45640a9b
+data/Split_smol/train/Dermatofibroma/ISIC_0027008.jpg,Dermatofibroma,train,257,train,600,450,5ff22fbd84ecc766a084ef5f4def3695
+data/Split_smol/train/Dermatofibroma/ISIC_0027044.jpg,Dermatofibroma,train,245,train,600,450,e2f4d8711432bc8827c1284080b740f0
+data/Split_smol/train/Dermatofibroma/ISIC_0027107.jpg,Dermatofibroma,train,246,train,600,450,889094e771232e7289e711334938e565
+data/Split_smol/train/Dermatofibroma/ISIC_0027118.jpg,Dermatofibroma,train,247,train,600,450,29b1797c3f66b285204c9e5837a339fc
+data/Split_smol/train/Dermatofibroma/ISIC_0027141.jpg,Dermatofibroma,test,248,train,600,450,42dd61dd7da9c4baef1c18ca2de872b7
+data/Split_smol/train/Dermatofibroma/ISIC_0027188.jpg,Dermatofibroma,train,249,train,600,450,1029ffb36011ebfeccc3b74a63cc75ba
+data/Split_smol/train/Dermatofibroma/ISIC_0027488.jpg,Dermatofibroma,train,295,train,600,450,061c8b4a5d61e9a2da9418f4d1916556
+data/Split_smol/train/Dermatofibroma/ISIC_0027598.jpg,Dermatofibroma,test,250,train,600,450,f6e00a6ac9077e7cb7b8c99f0200784c
+data/Split_smol/train/Dermatofibroma/ISIC_0027613.jpg,Dermatofibroma,val,251,train,600,450,7286889e97152a1f22bdaca84da60863
+data/Split_smol/train/Dermatofibroma/ISIC_0027727.jpg,Dermatofibroma,val,252,train,600,450,e77efe771b22b71b01f83ca3708b0294
+data/Split_smol/train/Dermatofibroma/ISIC_0027745.jpg,Dermatofibroma,train,253,train,600,450,fa75879a04f37508bbe4f89960970716
+data/Split_smol/train/Dermatofibroma/ISIC_0027876.jpg,Dermatofibroma,train,254,train,600,450,d3adc470dfdd6f323790ef7977f6f8e4
+data/Split_smol/train/Dermatofibroma/ISIC_0028346.jpg,Dermatofibroma,train,280,train,600,450,70d966e229773f2730d573e0d6b507c6
+data/Split_smol/train/Dermatofibroma/ISIC_0028651.jpg,Dermatofibroma,train,255,train,600,450,24a58733604fcd296b43dac04c5652a4
+data/Split_smol/train/Dermatofibroma/ISIC_0028735.jpg,Dermatofibroma,train,256,train,600,450,919b1fcc037c0b1349fe22adcb0dd9b3
+data/Split_smol/train/Dermatofibroma/ISIC_0028790.jpg,Dermatofibroma,train,257,train,600,450,d04aea92db58fe5629d012fa594842d5
+data/Split_smol/train/Dermatofibroma/ISIC_0028880.jpg,Dermatofibroma,train,279,train,600,450,3d095fb5f0bfe7ffa84459c1b316c407
+data/Split_smol/train/Dermatofibroma/ISIC_0028926.jpg,Dermatofibroma,train,258,train,600,450,610f7a4b3752b17d9713eeb27105779a
+data/Split_smol/train/Dermatofibroma/ISIC_0029052.jpg,Dermatofibroma,train,259,train,600,450,b2f1853f55960025fa83e247552618f6
+data/Split_smol/train/Dermatofibroma/ISIC_0029130.jpg,Dermatofibroma,train,284,train,600,450,e8267b05996dec0966870395667f6c67
+data/Split_smol/train/Dermatofibroma/ISIC_0029177.jpg,Dermatofibroma,train,260,train,600,450,d80d6bde2d2fdbe86baf1249f6c68767
+data/Split_smol/train/Dermatofibroma/ISIC_0029248.jpg,Dermatofibroma,val,719,train,600,450,648e3a0852bbc7d76f5ad3ada2b4a566
+data/Split_smol/train/Dermatofibroma/ISIC_0029783.jpg,Dermatofibroma,test,261,train,600,450,6ff160858fde2a37ef54b2aeeb46e4d2
+data/Split_smol/train/Dermatofibroma/ISIC_0029891.jpg,Dermatofibroma,train,262,train,600,450,a08265b9780391246ba9e4e2be31e5b1
+data/Split_smol/train/Dermatofibroma/ISIC_0029962.jpg,Dermatofibroma,train,263,train,600,450,e46a613d1bd80bd02f08b199d7126ee5
+data/Split_smol/train/Dermatofibroma/ISIC_0029973.jpg,Dermatofibroma,train,264,train,600,450,7aceacbc6af62b07994409d94242a91a
+data/Split_smol/train/Dermatofibroma/ISIC_0030011.jpg,Dermatofibroma,train,265,train,600,450,13ac04e188412d33be364a06885d6441
+data/Split_smol/train/Dermatofibroma/ISIC_0030015.jpg,Dermatofibroma,train,266,train,600,450,8186687f33709c064e35bdd978c00ec3
+data/Split_smol/train/Dermatofibroma/ISIC_0030021.jpg,Dermatofibroma,val,267,train,600,450,c68aa8a6c79d9f309ac95fec7bfe156a
+data/Split_smol/train/Dermatofibroma/ISIC_0030244.jpg,Dermatofibroma,train,268,train,600,450,7427b63af27ded593cd52cc321497342
+data/Split_smol/train/Dermatofibroma/ISIC_0030321.jpg,Dermatofibroma,test,269,train,600,450,c05c59f05db11bad61066775996d29f7
+data/Split_smol/train/Dermatofibroma/ISIC_0030579.jpg,Dermatofibroma,train,270,train,600,450,f0460653fe55712e6a1887644e31c9ea
+data/Split_smol/train/Dermatofibroma/ISIC_0030665.jpg,Dermatofibroma,train,271,train,600,450,938a17f6fb1975438e88fe799c998e40
+data/Split_smol/train/Dermatofibroma/ISIC_0030757.jpg,Dermatofibroma,val,272,train,600,450,3777e86c31932e600c8d95c99b189996
+data/Split_smol/train/Dermatofibroma/ISIC_0030830.jpg,Dermatofibroma,train,273,train,600,450,f3ab82f4315ed2c598a6fb31bfad1326
+data/Split_smol/train/Dermatofibroma/ISIC_0030870.jpg,Dermatofibroma,train,274,train,600,450,1fbabb9f0b24b1fb4eaf2e17aa3c330c
+data/Split_smol/train/Dermatofibroma/ISIC_0031002.jpg,Dermatofibroma,train,275,train,600,450,1ef2bc8f98c0eaaee690a390b851ae0f
+data/Split_smol/train/Dermatofibroma/ISIC_0031123.jpg,Dermatofibroma,train,276,train,600,450,f0b2aab7c009fd7549efa9fb7b5e725a
+data/Split_smol/train/Dermatofibroma/ISIC_0031257.jpg,Dermatofibroma,train,277,train,600,450,e1006d7fcd8a03ab229e5539b8b2b78c
+data/Split_smol/train/Dermatofibroma/ISIC_0031271.jpg,Dermatofibroma,train,278,train,600,450,0d36a174aa836aa2dd238c9bd4e9b5fc
+data/Split_smol/train/Dermatofibroma/ISIC_0031309.jpg,Dermatofibroma,train,279,train,600,450,ad300b374e27768360faa0e979f0e77b
+data/Split_smol/train/Dermatofibroma/ISIC_0031344.jpg,Dermatofibroma,train,280,train,600,450,82ac364749267494b5841920ae5397a6
+data/Split_smol/train/Dermatofibroma/ISIC_0031358.jpg,Dermatofibroma,test,281,train,600,450,0507674b48da73c477421af5ace9ff11
+data/Split_smol/train/Dermatofibroma/ISIC_0031372.jpg,Dermatofibroma,train,709,train,600,450,fa17149e6ca22bba92e8426a837b3711
+data/Split_smol/train/Dermatofibroma/ISIC_0031429.jpg,Dermatofibroma,val,282,train,600,450,6debc29b8f9aec31b634284e25cc0ebd
+data/Split_smol/train/Dermatofibroma/ISIC_0031735.jpg,Dermatofibroma,val,283,train,600,450,9f8afae2a7f9fcb9281498555900f4ba
+data/Split_smol/train/Dermatofibroma/ISIC_0031799.jpg,Dermatofibroma,train,284,train,600,450,7744c5c6a866f580bd0ea5e630dd9576
+data/Split_smol/train/Dermatofibroma/ISIC_0031827.jpg,Dermatofibroma,train,285,train,600,450,4f6b8e6a59fb267daf84a8de1870b621
+data/Split_smol/train/Dermatofibroma/ISIC_0032114.jpg,Dermatofibroma,train,286,train,600,450,5f73168397a56e191b52b774d8ecc9f6
+data/Split_smol/train/Dermatofibroma/ISIC_0032138.jpg,Dermatofibroma,test,287,train,600,450,95c7f596e9f1eb0a3fdb84b7d670734d
+data/Split_smol/train/Dermatofibroma/ISIC_0032247.jpg,Dermatofibroma,train,288,train,600,450,546fd71c6e35d90cd51460dbdda64910
+data/Split_smol/train/Dermatofibroma/ISIC_0032410.jpg,Dermatofibroma,test,289,train,600,450,a7d30dca6623fc905356dc97fff64da7
+data/Split_smol/train/Dermatofibroma/ISIC_0032468.jpg,Dermatofibroma,train,290,train,600,450,75cc0ff9d0f7d09619653d7aa6378029
+data/Split_smol/train/Dermatofibroma/ISIC_0032613.jpg,Dermatofibroma,train,291,train,600,450,ae8fff3d9ce6dd03bd3d92c26747004f
+data/Split_smol/train/Dermatofibroma/ISIC_0032941.jpg,Dermatofibroma,test,292,train,600,450,83220616950659373666863f5a6d1129
+data/Split_smol/train/Dermatofibroma/ISIC_0033005.jpg,Dermatofibroma,train,293,train,600,450,f197ab7ffd3fecb826280e4ae2bdc924
+data/Split_smol/train/Dermatofibroma/ISIC_0033256.jpg,Dermatofibroma,train,294,train,600,450,3d23dcd5d805f6f9d08df845a84c448c
+data/Split_smol/train/Dermatofibroma/ISIC_0033422.jpg,Dermatofibroma,train,295,train,600,450,5c4b591d47cbad7b4b2da40698fc092e
+data/Split_smol/train/Dermatofibroma/ISIC_0033554.jpg,Dermatofibroma,test,296,train,600,450,a0e091617b18b78d85d526f4a0de1358
+data/Split_smol/train/Melanocytic nevus/ISIC_0000000.jpg,Melanocytic nevus,test,297,train,1022,767,6c96feb5cd287278233878ba356755e9
+data/Split_smol/train/Melanocytic nevus/ISIC_0000003.jpg,Melanocytic nevus,val,298,train,1022,767,1e5a5edff0f9be5c23843c2bf8207b57
+data/Split_smol/train/Melanocytic nevus/ISIC_0000006.jpg,Melanocytic nevus,train,299,train,1022,767,ef672ec245535160a1fc67802cb38c92
+data/Split_smol/train/Melanocytic nevus/ISIC_0000007.jpg,Melanocytic nevus,val,300,train,1022,767,8cfe4ee7467cec784e54b6ac9729d8ae
+data/Split_smol/train/Melanocytic nevus/ISIC_0000008.jpg,Melanocytic nevus,train,301,train,1022,767,5490221ac84ea474e370c8910acba7b4
+data/Split_smol/train/Melanocytic nevus/ISIC_0000009.jpg,Melanocytic nevus,train,302,train,1022,767,a3f4b82d8b3cf8019d44df81d81afae0
+data/Split_smol/train/Melanocytic nevus/ISIC_0000010.jpg,Melanocytic nevus,val,303,train,1022,767,d93848e494f8e78f383aae81a18cf74b
+data/Split_smol/train/Melanocytic nevus/ISIC_0000011.jpg,Melanocytic nevus,train,304,train,1022,767,e01312e28597f79f50cba8702780b2ca
+data/Split_smol/train/Melanocytic nevus/ISIC_0000012.jpg,Melanocytic nevus,train,305,train,1022,767,0fcf208847ad9ee31a08afe37b727155
+data/Split_smol/train/Melanocytic nevus/ISIC_0000014.jpg,Melanocytic nevus,val,306,train,1022,767,5acc1b90f95f6272086aee7d036e498d
+data/Split_smol/train/Melanocytic nevus/ISIC_0000018_downsampled.jpg,Melanocytic nevus,train,307,train,1024,768,307273c1abf6f4e001787ebddf80e15a
+data/Split_smol/train/Melanocytic nevus/ISIC_0000021_downsampled.jpg,Melanocytic nevus,train,308,train,1024,768,a982a816dceae27df0ebebd51c193ef8
+data/Split_smol/train/Melanocytic nevus/ISIC_0000023_downsampled.jpg,Melanocytic nevus,test,309,train,1024,768,ed41f18512fcf10f1310c6d6d1dd63a7
+data/Split_smol/train/Melanocytic nevus/ISIC_0000024_downsampled.jpg,Melanocytic nevus,train,310,train,1024,768,2901db6272f6392b342798f88a14f1b5
+data/Split_smol/train/Melanocytic nevus/ISIC_0000027_downsampled.jpg,Melanocytic nevus,train,311,train,1024,768,8c0f55930986bb03d3ed95dceeeb7e91
+data/Split_smol/train/Melanocytic nevus/ISIC_0000028_downsampled.jpg,Melanocytic nevus,val,312,train,1024,768,ff0c80c199957e813fbe9e637fdab81f
+data/Split_smol/train/Melanocytic nevus/ISIC_0000037_downsampled.jpg,Melanocytic nevus,train,313,train,1024,768,5752b14443fa8be34a81ef0508c18761
+data/Split_smol/train/Melanocytic nevus/ISIC_0000039_downsampled.jpg,Melanocytic nevus,train,314,train,1024,768,aeb74aa950cf976755f8798b8531807f
+data/Split_smol/train/Melanocytic nevus/ISIC_0000041_downsampled.jpg,Melanocytic nevus,train,315,train,1024,768,79fc73ac453a7f5e9f2d65d04eb7689f
+data/Split_smol/train/Melanocytic nevus/ISIC_0000042_downsampled.jpg,Melanocytic nevus,train,316,train,1024,768,eb2de4524923d2783165334eb9873819
+data/Split_smol/train/Melanocytic nevus/ISIC_0000044_downsampled.jpg,Melanocytic nevus,val,317,train,1024,768,93cdaac3f7290e5d15031534ea323403
+data/Split_smol/train/Melanocytic nevus/ISIC_0000047_downsampled.jpg,Melanocytic nevus,train,318,train,1024,768,d59ec3d96da878a53737154ba9f40f97
+data/Split_smol/train/Melanocytic nevus/ISIC_0000048_downsampled.jpg,Melanocytic nevus,train,319,train,1024,768,428537186c0e356efc4403456cf5657d
+data/Split_smol/train/Melanocytic nevus/ISIC_0000050_downsampled.jpg,Melanocytic nevus,train,320,train,1024,768,e13353a8fc3d716da8c8a5462cc8ff9b
+data/Split_smol/train/Melanocytic nevus/ISIC_0000051_downsampled.jpg,Melanocytic nevus,test,321,train,1024,768,ff1e51b8982f7ac99b625329d7bddadb
+data/Split_smol/train/Melanocytic nevus/ISIC_0000052_downsampled.jpg,Melanocytic nevus,train,322,train,1024,768,a3398b8214634abba73b0bfdeabd36ec
+data/Split_smol/train/Melanocytic nevus/ISIC_0000053_downsampled.jpg,Melanocytic nevus,train,323,train,1024,768,41cca36b303dc3fe4dcc9d1c4c20c10c
+data/Split_smol/train/Melanocytic nevus/ISIC_0000055_downsampled.jpg,Melanocytic nevus,train,324,train,1024,768,9e592a542c5253d46e2ab215b3c3cc43
+data/Split_smol/train/Melanocytic nevus/ISIC_0000059_downsampled.jpg,Melanocytic nevus,test,325,train,1024,768,50c35cab543b2a9bb6411872f538922e
+data/Split_smol/train/Melanocytic nevus/ISIC_0000060_downsampled.jpg,Melanocytic nevus,train,326,train,1024,768,11b7682fcea64de54d5063f1938c796a
+data/Split_smol/train/Melanocytic nevus/ISIC_0000061_downsampled.jpg,Melanocytic nevus,train,327,train,1024,768,bf611481b6610a7b8234531a042e1bc2
+data/Split_smol/train/Melanocytic nevus/ISIC_0000063_downsampled.jpg,Melanocytic nevus,train,328,train,1024,768,e8604681ae21bb209a21b3c433d473ce
+data/Split_smol/train/Melanocytic nevus/ISIC_0000064_downsampled.jpg,Melanocytic nevus,train,329,train,1024,768,5530550491553202deee5a7552e4aa9f
+data/Split_smol/train/Melanocytic nevus/ISIC_0000066.jpg,Melanocytic nevus,train,330,train,962,722,2266477b06e320dafe9ef0035d0822af
+data/Split_smol/train/Melanocytic nevus/ISIC_0000067.jpg,Melanocytic nevus,train,331,train,962,722,6ac713f27b9574e1e41c2ad5acb6b4cb
+data/Split_smol/train/Melanocytic nevus/ISIC_0000068.jpg,Melanocytic nevus,test,332,train,962,722,fb993956ad81355fa6781b3cfe247544
+data/Split_smol/train/Melanocytic nevus/ISIC_0000069.jpg,Melanocytic nevus,train,333,train,1022,767,9430092253c15239107e15e18fbc7d34
+data/Split_smol/train/Melanocytic nevus/ISIC_0000072.jpg,Melanocytic nevus,train,334,train,1022,767,02f802aa3f6bd9e4894c387a59f22a10
+data/Split_smol/train/Melanocytic nevus/ISIC_0000073.jpg,Melanocytic nevus,val,335,train,1022,767,5109b46d9f49257694c4610b398dfa82
+data/Split_smol/train/Melanocytic nevus/ISIC_0000079_downsampled.jpg,Melanocytic nevus,train,336,train,1024,768,6edb1397c7337b1ed73f65752a4ea042
+data/Split_smol/train/Melanocytic nevus/ISIC_0000081_downsampled.jpg,Melanocytic nevus,train,337,train,1024,768,7d5eb1e0928db44ad4815ea43de7bea5
+data/Split_smol/train/Melanocytic nevus/ISIC_0000082_downsampled.jpg,Melanocytic nevus,test,338,train,1024,768,d9e45ee59dcd03d268c1e96e9c38d398
+data/Split_smol/train/Melanocytic nevus/ISIC_0000085_downsampled.jpg,Melanocytic nevus,test,339,train,1024,768,92f534ac6ea5565f076f70d347137dda
+data/Split_smol/train/Melanocytic nevus/ISIC_0000086_downsampled.jpg,Melanocytic nevus,train,340,train,1024,768,5179513d284714552421ff4b5eb23841
+data/Split_smol/train/Melanocytic nevus/ISIC_0000087_downsampled.jpg,Melanocytic nevus,val,341,train,1024,768,a5ee871feb47729046e2d7aaecb94349
+data/Split_smol/train/Melanocytic nevus/ISIC_0000088_downsampled.jpg,Melanocytic nevus,train,342,train,1024,768,53039a3a9ee3e604bf53dc25f5b97f0c
+data/Split_smol/train/Melanocytic nevus/ISIC_0000089_downsampled.jpg,Melanocytic nevus,train,343,train,1024,768,fd03a6d5c9549f97bd1cdbe474af0821
+data/Split_smol/train/Melanocytic nevus/ISIC_0000091_downsampled.jpg,Melanocytic nevus,test,344,train,1024,768,f9f820c6c4d7740af87ef70d92fd7d48
+data/Split_smol/train/Melanocytic nevus/ISIC_0000092_downsampled.jpg,Melanocytic nevus,train,345,train,1024,768,7adface87e1d528ea031279b43263c33
+data/Split_smol/train/Melanocytic nevus/ISIC_0000094_downsampled.jpg,Melanocytic nevus,test,346,train,1024,768,41b28c98c68f5b70aa460948d77b7af1
+data/Split_smol/train/Melanocytic nevus/ISIC_0000095_downsampled.jpg,Melanocytic nevus,train,347,train,1024,768,689246ea37d19d86b53df76e9b7d0bac
+data/Split_smol/train/Melanocytic nevus/ISIC_0000096_downsampled.jpg,Melanocytic nevus,train,348,train,1024,768,4be18dbf94285a4af1c2c9b7dd522f2f
+data/Split_smol/train/Melanocytic nevus/ISIC_0000098_downsampled.jpg,Melanocytic nevus,train,349,train,1024,768,48d74ba78c1c7b823c7adb57aefb9948
+data/Split_smol/train/Melanocytic nevus/ISIC_0000099_downsampled.jpg,Melanocytic nevus,val,350,train,1024,768,9d2adbcedb07e79bf87a2a4de3ae4a2c
+data/Split_smol/train/Melanocytic nevus/ISIC_0000100_downsampled.jpg,Melanocytic nevus,train,351,train,1024,768,7665f3b7cd3ca910e7f208d8f896e2e4
+data/Split_smol/train/Melanocytic nevus/ISIC_0000102_downsampled.jpg,Melanocytic nevus,train,352,train,1024,768,0a944b4da1b7e130aff7c8d5cc1bb6e6
+data/Split_smol/train/Melanocytic nevus/ISIC_0000103_downsampled.jpg,Melanocytic nevus,train,353,train,1024,768,b5548f880bd892f3266bd4dddf97bc5b
+data/Split_smol/train/Melanocytic nevus/ISIC_0000104_downsampled.jpg,Melanocytic nevus,test,354,train,1024,768,b5e926b8d05d6ce424573b2d2450d59e
+data/Split_smol/train/Melanocytic nevus/ISIC_0000105_downsampled.jpg,Melanocytic nevus,train,355,train,1024,768,f094ba287cda7de48b5a7cfdcd56ed7b
+data/Split_smol/train/Melanocytic nevus/ISIC_0000107_downsampled.jpg,Melanocytic nevus,train,356,train,1024,768,ca78d5ab55ccb07307905357f368d19d
+data/Split_smol/train/Melanocytic nevus/ISIC_0000108_downsampled.jpg,Melanocytic nevus,train,357,train,1024,768,a9818c3a830aab31b49a2300d8c57e04
+data/Split_smol/train/Melanocytic nevus/ISIC_0000109_downsampled.jpg,Melanocytic nevus,val,358,train,1024,768,e230ff0e5152b3bcc46a17a3e5fcbce5
+data/Split_smol/train/Melanocytic nevus/ISIC_0000110_downsampled.jpg,Melanocytic nevus,train,359,train,1024,768,0b822d5779fa0db1f248daaf2ae58ff7
+data/Split_smol/train/Melanocytic nevus/ISIC_0000111_downsampled.jpg,Melanocytic nevus,val,360,train,1024,768,5d1ff7b15c8874889f50e0ae1cd0bc12
+data/Split_smol/train/Melanocytic nevus/ISIC_0000112_downsampled.jpg,Melanocytic nevus,train,361,train,1024,768,da9c60ad372206f35658cb8ac794c335
+data/Split_smol/train/Melanocytic nevus/ISIC_0000116_downsampled.jpg,Melanocytic nevus,train,362,train,1024,768,6886d5995864e1321da35d53abcc32c3
+data/Split_smol/train/Melanocytic nevus/ISIC_0000117_downsampled.jpg,Melanocytic nevus,train,363,train,1024,768,4a5946b23913afb9a4de4f06ae48acda
+data/Split_smol/train/Melanocytic nevus/ISIC_0000119_downsampled.jpg,Melanocytic nevus,train,364,train,1024,768,f0eaccdee3f9d7a94d60e3a88702ffee
+data/Split_smol/train/Melanocytic nevus/ISIC_0000120_downsampled.jpg,Melanocytic nevus,train,365,train,1024,768,8cbdb942f0ea53b337def7987a05d111
+data/Split_smol/train/Melanocytic nevus/ISIC_0000121_downsampled.jpg,Melanocytic nevus,train,366,train,1024,768,0b3a68f657c450ec89a236363dea43a9
+data/Split_smol/train/Melanocytic nevus/ISIC_0000122_downsampled.jpg,Melanocytic nevus,train,367,train,1024,768,890ea60529de00519fcb5c15c7bc61be
+data/Split_smol/train/Melanocytic nevus/ISIC_0000126_downsampled.jpg,Melanocytic nevus,test,368,train,1024,768,03cac02cb45f44bb8e1af0daf6541240
+data/Split_smol/train/Melanocytic nevus/ISIC_0000127_downsampled.jpg,Melanocytic nevus,train,369,train,1024,768,b857489165e3b8e61253a6aa4170dee6
+data/Split_smol/train/Melanocytic nevus/ISIC_0000129_downsampled.jpg,Melanocytic nevus,train,370,train,1024,768,66d7fd5ea5c42142e64121987ec17151
+data/Split_smol/train/Melanocytic nevus/ISIC_0000130_downsampled.jpg,Melanocytic nevus,val,371,train,1024,768,28b4d62f76c150a92ad0dfd938ee0241
+data/Split_smol/train/Melanocytic nevus/ISIC_0000131_downsampled.jpg,Melanocytic nevus,train,372,train,1024,768,dd7c70431c1ee0e32e7aa04c43bfd7f5
+data/Split_smol/train/Melanocytic nevus/ISIC_0000132_downsampled.jpg,Melanocytic nevus,train,373,train,1024,768,16265cc24b2fcb5f6f45350c1f3bbfa3
+data/Split_smol/train/Melanocytic nevus/ISIC_0000133_downsampled.jpg,Melanocytic nevus,train,374,train,1024,768,bda64bd94a56d6a50d76583e51b329c8
+data/Split_smol/train/Melanocytic nevus/ISIC_0000134_downsampled.jpg,Melanocytic nevus,train,375,train,1024,768,b46e6dc9ebd84818c9bbdfcdac39798a
+data/Split_smol/train/Melanocytic nevus/ISIC_0000136_downsampled.jpg,Melanocytic nevus,test,376,train,1024,768,b2091f175574c63f7a8fb705a3882bd9
+data/Split_smol/train/Melanoma/ISIC_0000002.jpg,Melanoma,train,377,train,1022,767,c77cefd6ce0990e56c4109636ab8daa8
+data/Split_smol/train/Melanoma/ISIC_0000004.jpg,Melanoma,train,378,train,1022,767,06850d96feff18398d6bfd2f273069d9
+data/Split_smol/train/Melanoma/ISIC_0000013.jpg,Melanoma,train,379,train,1022,767,f17d7dca6de3dc113cb7b24a56e12b8b
+data/Split_smol/train/Melanoma/ISIC_0000026_downsampled.jpg,Melanoma,val,380,train,1024,768,6119b4096d6dd8a54c255a4114e7a631
+data/Split_smol/train/Melanoma/ISIC_0000029_downsampled.jpg,Melanoma,train,381,train,1024,768,62d8844b045fb4ae3f1b8d2396c3e862
+data/Split_smol/train/Melanoma/ISIC_0000030_downsampled.jpg,Melanoma,train,382,train,1024,769,d7274e7443203d6930f65d6b7237edaa
+data/Split_smol/train/Melanoma/ISIC_0000031_downsampled.jpg,Melanoma,val,383,train,1024,768,cedad94ba52b5832644ace241d046040
+data/Split_smol/train/Melanoma/ISIC_0000035_downsampled.jpg,Melanoma,train,384,train,1024,768,8a3606c81fd1da59336e3b9ffb52c342
+data/Split_smol/train/Melanoma/ISIC_0000036_downsampled.jpg,Melanoma,test,385,train,1024,768,f245f1308c3adf5e8f6f641000f261bc
+data/Split_smol/train/Melanoma/ISIC_0000040_downsampled.jpg,Melanoma,train,386,train,1024,768,6b3de5c6eaec0313057868214f7fccfe
+data/Split_smol/train/Melanoma/ISIC_0000054_downsampled.jpg,Melanoma,train,387,train,1024,768,f85565656d53d79ee3a874820ea4b1ba
+data/Split_smol/train/Melanoma/ISIC_0000078_downsampled.jpg,Melanoma,train,388,train,1024,768,267c4e7389369ed8ebcc6a2fb6d463b3
+data/Split_smol/train/Melanoma/ISIC_0000139_downsampled.jpg,Melanoma,train,389,train,1024,768,b3039a14f6f03971a145aa2d7455e3f0
+data/Split_smol/train/Melanoma/ISIC_0000141_downsampled.jpg,Melanoma,train,390,train,1024,768,04fd8eb1f46aafcafa9735c440dbb186
+data/Split_smol/train/Melanoma/ISIC_0000142_downsampled.jpg,Melanoma,test,391,train,1024,768,255ef95847f62648a71b8cc61623032e
+data/Split_smol/train/Melanoma/ISIC_0000143_downsampled.jpg,Melanoma,train,392,train,1024,768,886a8ca8758d53af17e7a72e1ec0f621
+data/Split_smol/train/Melanoma/ISIC_0000145_downsampled.jpg,Melanoma,train,393,train,1024,768,d9c1ec95e6d8e31afd7afd9d31349700
+data/Split_smol/train/Melanoma/ISIC_0000146_downsampled.jpg,Melanoma,test,394,train,1024,768,11d3316fc27e21cba9cc31a2bb908b05
+data/Split_smol/train/Melanoma/ISIC_0000147_downsampled.jpg,Melanoma,val,395,train,1024,768,cd2f36c4f7c48d7f16512dc7d9a2b1a5
+data/Split_smol/train/Melanoma/ISIC_0000148_downsampled.jpg,Melanoma,test,396,train,1024,768,435fd314f9ef820ac5e558c313e41388
+data/Split_smol/train/Melanoma/ISIC_0000149_downsampled.jpg,Melanoma,train,397,train,1024,768,7869d68ee7859e382071b56b9be345ed
+data/Split_smol/train/Melanoma/ISIC_0000150_downsampled.jpg,Melanoma,train,398,train,1024,768,b2914d3683f1484584421d5f61d2e887
+data/Split_smol/train/Melanoma/ISIC_0000151_downsampled.jpg,Melanoma,val,399,train,1024,768,8d9a6c8cb25ca9b2451bd82e90d24476
+data/Split_smol/train/Melanoma/ISIC_0000153_downsampled.jpg,Melanoma,train,400,train,1024,768,12cd1a21474e7470c58a77312cb9a7d0
+data/Split_smol/train/Melanoma/ISIC_0000154_downsampled.jpg,Melanoma,train,401,train,1024,768,73927cd817574f3292a98c924d9938f0
+data/Split_smol/train/Melanoma/ISIC_0000155_downsampled.jpg,Melanoma,test,402,train,1024,768,d50f2271c3e3b95c27f1bea2a17a8310
+data/Split_smol/train/Melanoma/ISIC_0000156_downsampled.jpg,Melanoma,train,403,train,1024,768,d41048c6483a4e90353d7e2ef315c2bd
+data/Split_smol/train/Melanoma/ISIC_0000157.jpg,Melanoma,val,404,train,963,629,34af1c424e0c03f088158956313dcc85
+data/Split_smol/train/Melanoma/ISIC_0000159.jpg,Melanoma,train,405,train,965,724,39f743b0b7296aa46a5e9f7e3269d34c
+data/Split_smol/train/Melanoma/ISIC_0000160.jpg,Melanoma,train,406,train,722,540,f5cd7c77ddb59b53f2a2539339d02b8b
+data/Split_smol/train/Melanoma/ISIC_0000161.jpg,Melanoma,train,407,train,962,674,7949dfda5ded367ba85f98bfdd30ab72
+data/Split_smol/train/Melanoma/ISIC_0000162.jpg,Melanoma,train,408,train,964,640,a63de236d64bd587d930ce398e264c2e
+data/Split_smol/train/Melanoma/ISIC_0000163.jpg,Melanoma,val,409,train,965,649,d3a77219496451d1f2e2fbd8908f25c8
+data/Split_smol/train/Melanoma/ISIC_0000164.jpg,Melanoma,train,410,train,959,638,abf6f6d4b38b73cfdda14cbceb7c962f
+data/Split_smol/train/Melanoma/ISIC_0000165.jpg,Melanoma,train,411,train,961,649,9ae859081afe50f8e03d22ed720e5c2f
+data/Split_smol/train/Melanoma/ISIC_0000167.jpg,Melanoma,test,412,train,965,624,f6d13cf7f2e001b1aaccb02307d4e3ca
+data/Split_smol/train/Melanoma/ISIC_0000169.jpg,Melanoma,train,413,train,722,542,233aad2932b064c71d7c02aae1aad643
+data/Split_smol/train/Melanoma/ISIC_0000171.jpg,Melanoma,train,414,train,964,720,3655b1eacbf270d8ac1677f00a6691d0
+data/Split_smol/train/Melanoma/ISIC_0000173.jpg,Melanoma,val,415,train,722,545,8b06082699717e09a0955cdd61fe1de8
+data/Split_smol/train/Melanoma/ISIC_0000174.jpg,Melanoma,train,416,train,960,724,1dd9e354135d40f8f3a6b64ab16dc13d
+data/Split_smol/train/Melanoma/ISIC_0000176_downsampled.jpg,Melanoma,train,417,train,857,1024,a9a10011b54b47af45fd8f821f610144
+data/Split_smol/train/Melanoma/ISIC_0000276.jpg,Melanoma,train,418,train,1024,768,357ca48c0acaf0f18710567adc9a345b
+data/Split_smol/train/Melanoma/ISIC_0000277.jpg,Melanoma,train,419,train,1024,768,d22b2577e176ecf0bec0ea047ac0d2a0
+data/Split_smol/train/Melanoma/ISIC_0000278.jpg,Melanoma,train,420,train,1024,768,cdf830490ec214b308ff7a22d182a71d
+data/Split_smol/train/Melanoma/ISIC_0000281.jpg,Melanoma,train,421,train,1024,768,16b3f34c68dda31e63f5c5837bf3c146
+data/Split_smol/train/Melanoma/ISIC_0000282.jpg,Melanoma,train,422,train,1024,768,9057ec48fd25749ba1ce382896d8af80
+data/Split_smol/train/Melanoma/ISIC_0000285.jpg,Melanoma,train,423,train,1024,768,499f15bf7d7fdfca64cf74f33b903d34
+data/Split_smol/train/Melanoma/ISIC_0000287.jpg,Melanoma,train,424,train,1024,768,001811472ec3a2485d8ea3447e994f15
+data/Split_smol/train/Melanoma/ISIC_0000288.jpg,Melanoma,train,425,train,1024,768,c54d31fa241de132a43c25799b7090be
+data/Split_smol/train/Melanoma/ISIC_0000289.jpg,Melanoma,train,426,train,1024,768,438837197ec3cf1fadaf4e56ef5b5b53
+data/Split_smol/train/Melanoma/ISIC_0000290.jpg,Melanoma,train,427,train,1024,768,613e68b24864c9c53d21eaf153db5cce
+data/Split_smol/train/Melanoma/ISIC_0000292.jpg,Melanoma,train,428,train,1024,768,d3ed694f4ce36384921bd9502740f542
+data/Split_smol/train/Melanoma/ISIC_0000293.jpg,Melanoma,train,429,train,1024,768,ad3ec2806bff33eee0f26922a7e97e89
+data/Split_smol/train/Melanoma/ISIC_0000294.jpg,Melanoma,train,430,train,1024,768,db4b9a21307375ba502487325102aee4
+data/Split_smol/train/Melanoma/ISIC_0000295.jpg,Melanoma,test,431,train,767,576,9dc3ada5189b81e1ed6e3ad16920087e
+data/Split_smol/train/Melanoma/ISIC_0000297.jpg,Melanoma,val,432,train,767,576,116bfda5aa0ac16c24ae5c7a1e5e35a0
+data/Split_smol/train/Melanoma/ISIC_0000299.jpg,Melanoma,train,433,train,767,576,34b9970bbd5a9177629d2cd2e4c10749
+data/Split_smol/train/Melanoma/ISIC_0000300.jpg,Melanoma,train,434,train,767,576,db4a48ba0b91caedb1ef6cfb40300acd
+data/Split_smol/train/Melanoma/ISIC_0000301.jpg,Melanoma,train,435,train,767,576,8528285156436739f072b9115c87b21e
+data/Split_smol/train/Melanoma/ISIC_0000303.jpg,Melanoma,train,436,train,767,576,95277a3b9214674478aef209527f22b3
+data/Split_smol/train/Melanoma/ISIC_0000306.jpg,Melanoma,test,437,train,767,576,e46e9f76dd1bc0591917557eb05ad4b2
+data/Split_smol/train/Melanoma/ISIC_0000307.jpg,Melanoma,train,438,train,767,576,c4d354ecf5d348cc2011f9291a7820d8
+data/Split_smol/train/Melanoma/ISIC_0000311.jpg,Melanoma,train,439,train,767,576,df114210ef689b10a31bee7146fdc395
+data/Split_smol/train/Melanoma/ISIC_0000314.jpg,Melanoma,train,440,train,767,576,03e2b1de126b2b63c02c3b5012d2d359
+data/Split_smol/train/Melanoma/ISIC_0000390_downsampled.jpg,Melanoma,train,441,train,1024,768,12d52e34a1259892672757635d9b0ffc
+data/Split_smol/train/Melanoma/ISIC_0000393_downsampled.jpg,Melanoma,train,442,train,1024,768,05003423c16a195f445168ab252869be
+data/Split_smol/train/Melanoma/ISIC_0000395_downsampled.jpg,Melanoma,test,443,train,1024,768,1abd57125d23d3a4c03f4282597d2691
+data/Split_smol/train/Melanoma/ISIC_0000410_downsampled.jpg,Melanoma,train,444,train,1024,878,664f81baa7f25a82621af82cdc156855
+data/Split_smol/train/Melanoma/ISIC_0000412_downsampled.jpg,Melanoma,train,445,train,1024,861,1f7c463bb6aa12ba504203301324701e
+data/Split_smol/train/Melanoma/ISIC_0000413_downsampled.jpg,Melanoma,val,446,train,1024,768,01abc44703f1dbbc7629cd2cc124f86b
+data/Split_smol/train/Melanoma/ISIC_0000415_downsampled.jpg,Melanoma,val,447,train,1024,768,6fbfcd40bab70ea8161dee34cf08d76a
+data/Split_smol/train/Melanoma/ISIC_0000420_downsampled.jpg,Melanoma,train,448,train,1024,768,519751739e3829b03c4eaa63ad6590d9
+data/Split_smol/train/Melanoma/ISIC_0000434_downsampled.jpg,Melanoma,train,449,train,1024,768,71387fbae2223c992146d2579d454e3d
+data/Split_smol/train/Melanoma/ISIC_0000445_downsampled.jpg,Melanoma,train,450,train,1024,768,b52fda2f1c552a55ac712cfea4100938
+data/Split_smol/train/Melanoma/ISIC_0000463_downsampled.jpg,Melanoma,train,451,train,1024,680,89c15409b3c0dd792256a76d47b12180
+data/Split_smol/train/Melanoma/ISIC_0000466.jpg,Melanoma,train,452,train,919,802,9545628cba0992ddd7e8ab916e0bfc83
+data/Split_smol/train/Melanoma/ISIC_0000482.jpg,Melanoma,train,453,train,919,802,5c89b54c4be988fa61f7fc60b5b9ee85
+data/Split_smol/train/Melanoma/ISIC_0000484.jpg,Melanoma,train,454,train,919,802,b933dbe381a8a3c2a2808faf0aa2d471
+data/Split_smol/train/Melanoma/ISIC_0000487.jpg,Melanoma,train,455,train,919,802,8f1766804ed94fcfc4516526e8dce201
+data/Split_smol/train/Melanoma/ISIC_0000511.jpg,Melanoma,test,456,train,919,802,726bf619ea72797a6b78f674b5acb595
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024329.jpg,Squamous cell carcinoma,train,457,train,600,450,259c1d09f3fd69c357d4cea415edb289
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024372.jpg,Squamous cell carcinoma,val,458,train,600,450,4c3f99b78b3d2ac9f81edf0cd491801c
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024418.jpg,Squamous cell carcinoma,train,459,train,600,450,70c85500fb8f41acebae55b91fe8fd3d
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024463.jpg,Squamous cell carcinoma,train,460,train,600,450,41cf6c0020413f7d1ce97889e6417fb1
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024517.jpg,Squamous cell carcinoma,train,461,train,600,450,82fcda6f800c77ccf9d16dfed4344804
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024522.jpg,Squamous cell carcinoma,train,462,train,600,450,82ed3a814644402840c5a36d73cd7dc6
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024539.jpg,Squamous cell carcinoma,train,463,train,600,450,b89fbef1f65e7e0396f761d34dbe42c2
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024562.jpg,Squamous cell carcinoma,train,464,train,600,450,dbd7e265a401b1eeb3d55b15b3930690
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024575.jpg,Squamous cell carcinoma,train,465,train,600,450,f2818e3366ddf5ac5ba60a19b1ef8905
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024579.jpg,Squamous cell carcinoma,train,466,train,600,450,6f1e69ccf6b00c1a39bd79b6edb415cc
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024710.jpg,Squamous cell carcinoma,train,467,train,600,450,6affb6c2379a6b1e1fecf819cc6f5b00
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0024925.jpg,Squamous cell carcinoma,train,468,train,600,450,b74862ff72ca54e18434182059903046
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025069.jpg,Squamous cell carcinoma,train,469,train,600,450,9416cab721c7fddd208c67e9dc836525
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025089.jpg,Squamous cell carcinoma,test,470,train,600,450,262bdb378fee26452b182334cbd23ea1
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025130.jpg,Squamous cell carcinoma,train,471,train,600,450,6d940f705bb5e0bb34fdc2eb9be4f7b8
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025178.jpg,Squamous cell carcinoma,train,472,train,600,450,79d352db77dd81b747827da9f03a780e
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025182.jpg,Squamous cell carcinoma,train,473,train,600,450,506de60d3b8d125711dfd7fb39bf72e7
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025264.jpg,Squamous cell carcinoma,train,474,train,600,450,03323ad3e9a70eb235fdd39d64ad01ee
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025319.jpg,Squamous cell carcinoma,val,475,train,600,450,c3d0e58fb4fed4485eea4642b7f32903
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025331.jpg,Squamous cell carcinoma,train,476,train,600,450,cfe6cb3185f9a30dcadd7787b732560a
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025350.jpg,Squamous cell carcinoma,train,477,train,600,450,58726c0e37f4fe0c47ecd162f7dfd656
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025358.jpg,Squamous cell carcinoma,test,478,train,600,450,dbcec0e9f8fcb077a8fe25fc4df55f5d
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025411.jpg,Squamous cell carcinoma,train,479,train,600,450,58320320dd3ef5c1cee4c74e2f357fd8
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025471.jpg,Squamous cell carcinoma,val,480,train,600,450,c61e87c8244ce4941858a90471efcd6b
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025539.jpg,Squamous cell carcinoma,train,481,train,600,450,11db158d908131d44ff0cf1c3669c5d7
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025577.jpg,Squamous cell carcinoma,train,482,train,600,450,6cf3df79f0cc5db3d2631dfe0ad500c7
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025637.jpg,Squamous cell carcinoma,train,483,train,600,450,32df21ee39e6d5140812994781dd70ad
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025696.jpg,Squamous cell carcinoma,train,484,train,600,450,d9ff5c04cc497f556b038c003492ed84
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025790.jpg,Squamous cell carcinoma,train,485,train,600,450,85362a48d33a3a9e27e7c25de61b2884
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025808.jpg,Squamous cell carcinoma,test,486,train,600,450,54f6d532647686aad30a154e0f2db7bc
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025811.jpg,Squamous cell carcinoma,train,487,train,600,450,dc47897cda4f3357aae86fec34446dfd
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0025831.jpg,Squamous cell carcinoma,test,488,train,600,450,f0b9e908b8679675f693725167d041fd
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026014.jpg,Squamous cell carcinoma,train,489,train,600,450,8652c1c151ca435d48d573117405971d
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026083.jpg,Squamous cell carcinoma,train,532,train,600,450,a2296650b6bb335c1e40877479d1f914
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026100.jpg,Squamous cell carcinoma,train,490,train,600,450,ebbb3a1691459551e62179bd3444362a
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026138.jpg,Squamous cell carcinoma,val,491,train,600,450,ff80876f2506f1293982973310c2f53e
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026152.jpg,Squamous cell carcinoma,train,492,train,600,450,0d9d56de055b7f2edafaeb2e11dc7dad
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026203.jpg,Squamous cell carcinoma,train,493,train,600,450,7362e79210b7d12eda81df226f3b6cc5
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026319.jpg,Squamous cell carcinoma,train,494,train,600,450,ef9bf2a8217d54e959123a3aa1adf174
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026388.jpg,Squamous cell carcinoma,train,495,train,600,450,695516ae77c748165212bbc0a49516b1
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026411.jpg,Squamous cell carcinoma,train,496,train,600,450,fbe4427d53c9d47c5cd5a693f3e2acdf
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026466.jpg,Squamous cell carcinoma,val,497,train,600,450,bc8b80a0e3ecb4f6a2d9aa46cef1bf51
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026492.jpg,Squamous cell carcinoma,val,779,train,600,450,de5a5c0f54ce633620a87c0ce13b052c
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026549.jpg,Squamous cell carcinoma,train,498,train,600,450,25bf3715bc74939ad9ff9ba700a83904
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026645.jpg,Squamous cell carcinoma,train,499,train,600,450,5593a6f3389870fceeec3b4661f7988f
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026720.jpg,Squamous cell carcinoma,train,500,train,600,450,580e80f4e74f8b10dbd7c2e637da6b7b
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026872.jpg,Squamous cell carcinoma,train,501,train,600,450,b9f020661418972623be9173006a6eca
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026927.jpg,Squamous cell carcinoma,val,502,train,600,450,5f605275baf6afd3761eac3683955317
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0026992.jpg,Squamous cell carcinoma,train,503,train,600,450,f541756ed4a84aef2f75cb07516a7548
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027047.jpg,Squamous cell carcinoma,test,504,train,600,450,1675be459d039ea9fd6d5a3d35bda000
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027084.jpg,Squamous cell carcinoma,test,505,train,600,450,0cf41d6a517baee2a7981c5a236e3ded
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027178.jpg,Squamous cell carcinoma,train,506,train,600,450,1eb5b274dc66d23bec2464686a2ce916
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027184.jpg,Squamous cell carcinoma,train,507,train,600,450,6d29c9fad8a6d68ae18704ff9cef3acc
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027231.jpg,Squamous cell carcinoma,train,508,train,600,450,a32c8acfa7579158f2b3bbe3203005f6
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027343.jpg,Squamous cell carcinoma,val,509,train,600,450,713ed9e9dcc0da7a00e1e19cdb2be942
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027506.jpg,Squamous cell carcinoma,train,510,train,600,450,4ff73ecccf22025bd028b9d26810722c
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027529.jpg,Squamous cell carcinoma,train,511,train,600,450,8472790f0a7b88a1a3c124e1a927d2f3
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027550.jpg,Squamous cell carcinoma,train,512,train,600,450,515243a0ab2d39db5a2c46585a52b5af
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027577.jpg,Squamous cell carcinoma,train,513,train,600,450,290d5de39fc8d8904d099eb1aedea419
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027678.jpg,Squamous cell carcinoma,train,514,train,600,450,7e9389a575d8b802720e8b5a81c86494
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027700.jpg,Squamous cell carcinoma,train,515,train,600,450,c8a43bf836f739bff5252c39d830be29
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027719.jpg,Squamous cell carcinoma,train,516,train,600,450,d616ed68abb9d2d9ef1d2d8903b475f4
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027767.jpg,Squamous cell carcinoma,test,517,train,600,450,ba05da917078e62e363c56fd1963f18b
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0027930.jpg,Squamous cell carcinoma,val,518,train,600,450,184a599bc699239a12b68f2e32bc1252
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028132.jpg,Squamous cell carcinoma,train,519,train,600,450,4cdebd75ac03eadb850ae1e0f5a8b1aa
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028158.jpg,Squamous cell carcinoma,test,520,train,600,450,1357500e54d8aef1963861c5c1c65374
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028224.jpg,Squamous cell carcinoma,test,521,train,600,450,722d534f70243d9283c4825d53b9ca69
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028231.jpg,Squamous cell carcinoma,train,522,train,600,450,391ba4641637e763ba3ff805d9253182
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028232.jpg,Squamous cell carcinoma,test,531,train,600,450,c890c1b9676217da37aca40e108b7f56
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028335.jpg,Squamous cell carcinoma,train,523,train,600,450,6434b553d59f0db38aff6bde424f072a
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028372.jpg,Squamous cell carcinoma,val,524,train,600,450,b42530a22925790e76eb371a1649dbfe
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028381.jpg,Squamous cell carcinoma,train,525,train,600,450,e81b68cbbfe281b45a67a696d7ea519d
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028499.jpg,Squamous cell carcinoma,test,526,train,600,450,a1f95df9ce2284aa6af2382755dfc83b
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028644.jpg,Squamous cell carcinoma,train,527,train,600,450,6cae2185a923b17482a2164a8a0df46c
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028659.jpg,Squamous cell carcinoma,val,528,train,600,450,80dd95faae53f4220c975a2bcb53babb
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028730.jpg,Squamous cell carcinoma,train,529,train,600,450,19e70b486c5f7fc145e08d167c798ba6
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028763.jpg,Squamous cell carcinoma,val,530,train,600,450,78f36a4493788b847e9effc1a44eaf67
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028816.jpg,Squamous cell carcinoma,test,531,train,600,450,900ff6693ddf494834729bd85ac5d2bf
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0028872.jpg,Squamous cell carcinoma,train,532,train,600,450,f0f6de9881f44f4cd315b39bc6f0da58
+data/Split_smol/train/Squamous cell carcinoma/ISIC_0029043.jpg,Squamous cell carcinoma,train,768,train,600,450,e582d2decd51486de4979fbc1496b960
+data/Split_smol/train/Tinea Ringworm Candidiasis/148018-1.jpg,Tinea Ringworm Candidiasis,train,533,train,234,271,1f6f843ba711121d928f7953acf37157
+data/Split_smol/train/Tinea Ringworm Candidiasis/148018.jpg,Tinea Ringworm Candidiasis,train,534,train,229,262,43d1769bbb7086abb1a6aa222c76f3f8
+data/Split_smol/train/Tinea Ringworm Candidiasis/15997525228_30a0f1256f_z.jpg,Tinea Ringworm Candidiasis,val,535,train,224,357,d8b0e4843cb21de23b0114d3869507c0
+"data/Split_smol/train/Tinea Ringworm Candidiasis/300px-Ringworm_on_the_arm,_or_tinea_corporis_due_to_Trichophyton_mentagrophytes_PHIL_2938_lores.jpg",Tinea Ringworm Candidiasis,val,536,train,300,213,71197bc368c638d3fe5cc50c41e7abec
+data/Split_smol/train/Tinea Ringworm Candidiasis/afp20030101p101-f1.jpg,Tinea Ringworm Candidiasis,train,537,train,177,189,cb69d5113d766f49876f6d2c6bdf161d
+data/Split_smol/train/Tinea Ringworm Candidiasis/afp20080515p1415-f2.jpg,Tinea Ringworm Candidiasis,test,538,train,270,210,ab9b40e4c293e1a1dc80d7c3897d08d5
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_11046_2008_9101_Fig2_HTML.jpg,Tinea Ringworm Candidiasis,train,539,train,157,119,2c8122768ec6d381345b535baee720ec
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_1200px-Oberflachlicher_Hautpilz.jpg,Tinea Ringworm Candidiasis,val,540,train,874,678,6314c62e13c3b092a198d885f2ce1881
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_15436_lores.jpg,Tinea Ringworm Candidiasis,train,541,train,358,434,cc3e0ad0dd8f19a1e6041411fc3ff4cb
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_241-1.jpg,Tinea Ringworm Candidiasis,train,542,train,500,368,4425f30337f468e43922ebb9f3bc2acf
+"data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_300px-Ringworm_on_the_arm,_or_tinea_corporis_due_to_Trichophyton_mentagrophytes_PHIL_2938_lores.jpg",Tinea Ringworm Candidiasis,test,543,train,300,213,a79dfa8a9d6a9a3d9ed5cacaed6dbdfd
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_B9780702044496000291_f029-001-9780702044496.jpg,Tinea Ringworm Candidiasis,train,544,train,81,76,da3ad23383b11a1bde911a0fa0456928
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Cv-1.png,Tinea Ringworm Candidiasis,train,545,train,72,137,eb50a4bf30e5d82b84cb7f67e6348bed
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Daad-khujli-kya-hai-or-daad-ka-treatment-ilaj-in-Hindi.jpg,Tinea Ringworm Candidiasis,train,546,train,189,244,ce5b1e1c813e05ac46b3f8b6ca5824f9
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Direct-microscopic-examination-revealed-endothrix-infection-with-chains-of-conidia-in-and_Q320.jpg,Tinea Ringworm Candidiasis,train,547,train,208,222,2cfec9a1e058bb855c5e93077ede802b
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_F2.large.jpg,Tinea Ringworm Candidiasis,train,548,train,1083,1280,5e10f87e67528f95368fc3f0d6a74ee6
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_IJD-62-227-g006.jpg,Tinea Ringworm Candidiasis,train,549,train,344,524,1dd7712db07797a0ab5b1d244fb2b717
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Rid-of-Ringworm-HS001.jpg,Tinea Ringworm Candidiasis,train,550,train,741,494,8b9713227bf886eecaefec8a93b6a434
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Ringworm (7).jpg,Tinea Ringworm Candidiasis,val,551,train,606,544,9f1975c12c1d9a130aff338779c3b978
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Ringworm-The-identifying-ring-shaped-rash-2486729.jpg,Tinea Ringworm Candidiasis,train,552,train,590,350,3e09ba61126d3f501dbd7d1155b577b0
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Ringworm-Titel.jpg,Tinea Ringworm Candidiasis,test,553,train,422,428,e505d26d6c906eb3c2782c372ac78a26
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Ringworm-sm.jpg,Tinea Ringworm Candidiasis,train,554,train,364,261,dba9d3b770ef40a78fe8f3829e424aca
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_S_1017_Pityriais_rosea_M2400164.max-600x600.jpg,Tinea Ringworm Candidiasis,val,555,train,600,399,87c3c361f3383fd752a9592e0d829cd8
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112100.png,Tinea Ringworm Candidiasis,train,556,train,416,458,4ef5308005e1d6cd362583f59b1807a1
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112113.png,Tinea Ringworm Candidiasis,train,557,train,883,808,8fc164d36768c3919b587dc654f74b76
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112140.png,Tinea Ringworm Candidiasis,test,558,train,642,468,e76b1a69b86d6fc4e5fc927d0cec82f3
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112150.png,Tinea Ringworm Candidiasis,train,559,train,497,400,0d126a02ad46d6a151d8413b64ece506
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112208.png,Tinea Ringworm Candidiasis,train,560,train,400,432,553cf1b2aebe1c936d303cb795771dca
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112538.png,Tinea Ringworm Candidiasis,test,561,train,490,527,f1157701023f10a25cfe440d070068c7
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112600.png,Tinea Ringworm Candidiasis,train,562,train,277,293,b4cb42677f3dd7c7b25058b11d6ca3af
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112621.png,Tinea Ringworm Candidiasis,train,563,train,300,290,15d65b09aa490b2f7e25f418f97801b4
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112636.png,Tinea Ringworm Candidiasis,train,564,train,287,357,ac4a2dd64deea124cf97004937414692
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112650.png,Tinea Ringworm Candidiasis,val,565,train,308,362,543f28c3971c8f775945f9f745b4199a
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112815.png,Tinea Ringworm Candidiasis,val,566,train,521,445,f933fa9be87d32966ad9fd2f573f9107
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112827.png,Tinea Ringworm Candidiasis,train,567,train,740,630,da643c536dbbf471ab24ca7a4ff0a8ff
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112859.png,Tinea Ringworm Candidiasis,val,568,train,716,452,a88de9ff16849d18dc63be1a0d1fe6dc
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112937.png,Tinea Ringworm Candidiasis,train,569,train,788,502,986c500d96e0e3b8f34cc600eb5d9feb
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_Screenshot 2021-09-14 112945.png,Tinea Ringworm Candidiasis,train,570,train,738,517,472ccbdb93e160248dd9f0f64f69807d
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_afp20030101p101-f1.jpg,Tinea Ringworm Candidiasis,train,571,train,177,189,9f3feb5ff26b77c1d6d0b6e89354f474
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_afp20141115p702-f1.jpg,Tinea Ringworm Candidiasis,test,572,train,300,249,6338b0a4264e9950a38e1303a3bf3c12
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_article_2083_cover_en_US.jpg,Tinea Ringworm Candidiasis,train,573,train,604,434,758c7ca9b6af2eba26b97cee6754588b
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_dermatomycosis-corporis-3.jpg,Tinea Ringworm Candidiasis,train,574,train,567,386,a646d9bb544ed7194245d4d99fdcc854
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_gWKFl81gOGebKIRUWg13lgp-O7X7GXiX1IOOqXBw-f2w.jpg,Tinea Ringworm Candidiasis,train,575,train,1200,680,05f3095d7126956d3868806388c60f27
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_gr6.jpg,Tinea Ringworm Candidiasis,train,576,train,297,185,6e1b9593e17f38c3be56353958d166cf
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_image.png,Tinea Ringworm Candidiasis,train,787,train,512,341,5cbf262f462bca373b891333bf3342d7
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_img200811101425_lg.jpg,Tinea Ringworm Candidiasis,train,577,train,915,985,98cb5067a09a4a1983ed29b37963c786
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_maxresdefault.jpg,Tinea Ringworm Candidiasis,train,578,train,605,554,a526f6e7b03d85fd2b157bd3263c646d
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_natural-treatment-Daad-khaj-khujli-ringworm-home-treatment-home-remedies-fungal-infection-treatment-symptom-pictures-diagnosis-hindi-gimtrend.blogspot.com.jpeg,Tinea Ringworm Candidiasis,train,579,train,266,190,dd55362d3aa458c8e21135e99b10db49
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_nejmicm1013871_f1.jpeg,Tinea Ringworm Candidiasis,train,580,train,1008,756,05498cf534079c0d1450ac689d37a295
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_pha-259018.jpg,Tinea Ringworm Candidiasis,train,581,train,615,578,b7c11f89139973e0107246d1689c4e71
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_ringworm (9).jpg,Tinea Ringworm Candidiasis,val,582,train,300,300,c761cda730e297545d2a640a167e31bc
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_ringworm-2.png,Tinea Ringworm Candidiasis,train,583,train,750,589,f7cb5f3cf89b7fefa16dda635b2dccd2
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_ringworm-on-neck.jpg,Tinea Ringworm Candidiasis,test,584,train,454,562,278362ebafa76770083e29c22ecc3359
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_ringworm1.jpg,Tinea Ringworm Candidiasis,test,585,train,320,217,b48366c86419ef8cdab5d50c5ba252b3
+data/Split_smol/train/Tinea Ringworm Candidiasis/aug_0_ringworm_4x3.jpg.pagespeed.ce.XzSqpXITIx.jpg,Tinea Ringworm Candidiasis,train,586,train,1026,770,0f52e3134633a2ac8bf517eea897bf84
+data/Split_smol/train/Vascular lesion/ISIC_0024370.jpg,Vascular lesion,train,587,train,600,450,a3805a4a496f7a3c8a03e24cf7e86c3a
+data/Split_smol/train/Vascular lesion/ISIC_0024402.jpg,Vascular lesion,train,588,train,600,450,1ed7bff9d66d2f989ac405ba62a3583d
+data/Split_smol/train/Vascular lesion/ISIC_0024475.jpg,Vascular lesion,train,589,train,600,450,77a09f92cbc8fa6eb6dca995f3d55f57
+data/Split_smol/train/Vascular lesion/ISIC_0024662.jpg,Vascular lesion,train,590,train,600,450,def4edb5d5c991c1aa3ee8c6f55bf38b
+data/Split_smol/train/Vascular lesion/ISIC_0024669.jpg,Vascular lesion,train,591,train,600,450,7148acfeb92b1a8ff5533ce1b38e81a0
+data/Split_smol/train/Vascular lesion/ISIC_0024904.jpg,Vascular lesion,train,607,train,600,450,455587fac12d54f3d7ec28bccc1cf13a
+data/Split_smol/train/Vascular lesion/ISIC_0025197.jpg,Vascular lesion,val,592,train,600,450,2281671a97cee3156cc58ac18d2047c3
+data/Split_smol/train/Vascular lesion/ISIC_0025244.jpg,Vascular lesion,train,593,train,600,450,8e46caf1f562e4cef89fc335b6b2b030
+data/Split_smol/train/Vascular lesion/ISIC_0025249.jpg,Vascular lesion,train,594,train,600,450,425862aaf3b7584b6e4f7c7a63ceb402
+data/Split_smol/train/Vascular lesion/ISIC_0025250.jpg,Vascular lesion,val,595,train,600,450,6bb0c3b676054af69634966c10c1a220
+data/Split_smol/train/Vascular lesion/ISIC_0025321.jpg,Vascular lesion,train,596,train,600,450,a9b47edca3519569c8dc313418407439
+data/Split_smol/train/Vascular lesion/ISIC_0025425.jpg,Vascular lesion,train,597,train,600,450,a8d0469ae82d7aebd401ee8bc74604ab
+data/Split_smol/train/Vascular lesion/ISIC_0025452.jpg,Vascular lesion,val,598,train,600,450,dbc77cd30cdf07fa6c2cd55d6df4d099
+data/Split_smol/train/Vascular lesion/ISIC_0025578.jpg,Vascular lesion,train,635,train,600,450,4ab96adc1a504d940f085bf16259e053
+data/Split_smol/train/Vascular lesion/ISIC_0025596.jpg,Vascular lesion,test,599,train,600,450,1c9b65b495b9628a7dee32c1f65b58d8
+data/Split_smol/train/Vascular lesion/ISIC_0025599.jpg,Vascular lesion,test,600,train,600,450,aeec9a853afec798429666178dc233ad
+data/Split_smol/train/Vascular lesion/ISIC_0025606.jpg,Vascular lesion,train,601,train,600,450,a9ac2cc1912209cc4d4090c39dd48fb7
+data/Split_smol/train/Vascular lesion/ISIC_0025612.jpg,Vascular lesion,train,602,train,600,450,51af47f121595eb5c8db60976547e961
+data/Split_smol/train/Vascular lesion/ISIC_0025680.jpg,Vascular lesion,train,603,train,600,450,e03e71d84224fd13aed672a65d706a05
+data/Split_smol/train/Vascular lesion/ISIC_0025707.jpg,Vascular lesion,test,604,train,600,450,dd671c13feec3424ad33c3c39ad36adb
+data/Split_smol/train/Vascular lesion/ISIC_0025873.jpg,Vascular lesion,train,605,train,600,450,7cd046396d9c015db1e71c02d0b31247
+data/Split_smol/train/Vascular lesion/ISIC_0026068.jpg,Vascular lesion,train,606,train,600,450,4647d802f739f835d439e339204f761a
+data/Split_smol/train/Vascular lesion/ISIC_0026092.jpg,Vascular lesion,train,607,train,600,450,bd20a734f4488af719e7a08def7e13c3
+data/Split_smol/train/Vascular lesion/ISIC_0026163.jpg,Vascular lesion,val,608,train,600,450,8488692afb6b2e63d8e6c83e55088000
+data/Split_smol/train/Vascular lesion/ISIC_0026336.jpg,Vascular lesion,test,609,train,600,450,f7f3773b56b0a70405aa61a4a6678337
+data/Split_smol/train/Vascular lesion/ISIC_0026349.jpg,Vascular lesion,train,610,train,600,450,f7b2b0f86fb28c9b63526abaeef4a04a
+data/Split_smol/train/Vascular lesion/ISIC_0026393.jpg,Vascular lesion,test,611,train,600,450,5317e9d9feb26622459d8eca108a1f9a
+data/Split_smol/train/Vascular lesion/ISIC_0026467.jpg,Vascular lesion,val,612,train,600,450,d96e5064d856e7bdb546029e3fdeb979
+data/Split_smol/train/Vascular lesion/ISIC_0026490.jpg,Vascular lesion,val,613,train,600,450,f5d9658cf41f002c971ebea9460b45e2
+data/Split_smol/train/Vascular lesion/ISIC_0026693.jpg,Vascular lesion,train,614,train,600,450,4c86b5d98ec1d0cd247ba120a2a236ef
+data/Split_smol/train/Vascular lesion/ISIC_0027159.jpg,Vascular lesion,val,615,train,600,450,f9bffdb851639e4c6b7e663bbc5e9d5a
+data/Split_smol/train/Vascular lesion/ISIC_0027210.jpg,Vascular lesion,test,616,train,600,450,be70732617464e4a03723bacd8091d96
+data/Split_smol/train/Vascular lesion/ISIC_0027256.jpg,Vascular lesion,test,617,train,600,450,a9b5acb818d9d5de04e6444ddfbccdac
+data/Split_smol/train/Vascular lesion/ISIC_0027269.jpg,Vascular lesion,train,618,train,600,450,c2330bc7b001c136d6eda4b72903591d
+data/Split_smol/train/Vascular lesion/ISIC_0027385.jpg,Vascular lesion,train,619,train,600,450,1326f73891df98609a15997594b3deaf
+data/Split_smol/train/Vascular lesion/ISIC_0027522.jpg,Vascular lesion,train,620,train,600,450,db1cf915054a429ccd8589403d9d9548
+data/Split_smol/train/Vascular lesion/ISIC_0027563.jpg,Vascular lesion,train,621,train,600,450,9607dd19c0d998dd1582fb2452c22316
+data/Split_smol/train/Vascular lesion/ISIC_0027665.jpg,Vascular lesion,test,622,train,600,450,708696fe5a6a188a1ffcb3fd2c30d4fc
+data/Split_smol/train/Vascular lesion/ISIC_0027672.jpg,Vascular lesion,train,623,train,600,450,1444ae63de2d675271d667faaa9676a2
+data/Split_smol/train/Vascular lesion/ISIC_0027856.jpg,Vascular lesion,train,624,train,600,450,7d059883307f678ef334806002ba7ef7
+data/Split_smol/train/Vascular lesion/ISIC_0027888.jpg,Vascular lesion,train,625,train,600,450,3d8d8e8f738dcf332fc52f47cfeed2da
+data/Split_smol/train/Vascular lesion/ISIC_0027903.jpg,Vascular lesion,train,626,train,600,450,1e3e2876d9017dd851cd89e3e293823d
+data/Split_smol/train/Vascular lesion/ISIC_0027937.jpg,Vascular lesion,train,627,train,600,450,83a353522ea544bd7fbaf04935ec7b0d
+data/Split_smol/train/Vascular lesion/ISIC_0028188.jpg,Vascular lesion,train,628,train,600,450,986a7ec799b04068406712ef5fe30acb
+data/Split_smol/train/Vascular lesion/ISIC_0028431.jpg,Vascular lesion,train,629,train,600,450,29e6192569b9ca378ddaafb5ee901401
+data/Split_smol/train/Vascular lesion/ISIC_0028680.jpg,Vascular lesion,train,630,train,600,450,b333b842fd988b5c6dc9102eb3d48a08
+data/Split_smol/train/Vascular lesion/ISIC_0028885.jpg,Vascular lesion,train,631,train,600,450,027b1c0154abb391df105ff1f9479b09
+data/Split_smol/train/Vascular lesion/ISIC_0029099.jpg,Vascular lesion,train,632,train,600,450,03b7d63ca4527de5a5773d3bb609c59b
+data/Split_smol/train/Vascular lesion/ISIC_0029404.jpg,Vascular lesion,train,633,train,600,450,d23de6779905cf801b2bb02ef1968abd
+data/Split_smol/train/Vascular lesion/ISIC_0029439.jpg,Vascular lesion,val,634,train,600,450,4ddcc88eb3e44a6242d0e6234613716d
+data/Split_smol/train/Vascular lesion/ISIC_0029448.jpg,Vascular lesion,train,635,train,600,450,c0b28d7f502802207743c43be4232469
+data/Split_smol/train/Vascular lesion/ISIC_0029486.jpg,Vascular lesion,train,636,train,600,450,0f90e2e6c2d7cfab2b8736407ed48067
+data/Split_smol/train/Vascular lesion/ISIC_0029514.jpg,Vascular lesion,train,637,train,600,450,e6a65707af9329f1e6577b3f75147602
+data/Split_smol/train/Vascular lesion/ISIC_0029877.jpg,Vascular lesion,train,638,train,600,450,f217d936ad2008e41d18bbc7b0da8144
+data/Split_smol/train/Vascular lesion/ISIC_0029889.jpg,Vascular lesion,train,639,train,600,450,b962b931d81f623830c2618f84cf1554
+data/Split_smol/train/Vascular lesion/ISIC_0030070.jpg,Vascular lesion,train,640,train,600,450,b8cb8fafd796a38551abb5e29784ddce
+data/Split_smol/train/Vascular lesion/ISIC_0030104.jpg,Vascular lesion,train,641,train,600,450,d35eacaef9fb9f0733ce84477c389dbc
+data/Split_smol/train/Vascular lesion/ISIC_0030283.jpg,Vascular lesion,test,642,train,600,450,ed782cf0d52245fe65b9c3b5e221bcae
+data/Split_smol/train/Vascular lesion/ISIC_0030606.jpg,Vascular lesion,train,643,train,600,450,5c57aa092f642e4d8135cf5838fe7ff8
+data/Split_smol/train/Vascular lesion/ISIC_0030722.jpg,Vascular lesion,train,644,train,600,450,07b0566070c4b0e4d7a87b33fcd19e7e
+data/Split_smol/train/Vascular lesion/ISIC_0030770.jpg,Vascular lesion,train,645,train,600,450,0a079c2856e191d660e2030c104bdebe
+data/Split_smol/train/Vascular lesion/ISIC_0030882.jpg,Vascular lesion,train,646,train,600,450,9b15b2c2403a45af20b16baf9f30a9eb
+data/Split_smol/train/Vascular lesion/ISIC_0030956.jpg,Vascular lesion,val,647,train,600,450,0956a8103dba896a3b55193a6e40b2d9
+data/Split_smol/train/Vascular lesion/ISIC_0031065.jpg,Vascular lesion,train,648,train,600,450,b6b7951d23b13acf066268393b9419fb
+data/Split_smol/train/Vascular lesion/ISIC_0031090.jpg,Vascular lesion,test,649,train,600,450,91157b85d42173bf2339915e49c8149c
+data/Split_smol/train/Vascular lesion/ISIC_0031093.jpg,Vascular lesion,train,650,train,600,450,3bb7196c67ded7f1bbd9707b544b5af2
+data/Split_smol/train/Vascular lesion/ISIC_0031201.jpg,Vascular lesion,train,651,train,600,450,03cb2381ef32eeaedd76186521c691f4
+data/Split_smol/train/Vascular lesion/ISIC_0031215.jpg,Vascular lesion,test,652,train,600,450,e5e780c50733a7beb3d44e96cf330ec5
+data/Split_smol/train/Vascular lesion/ISIC_0031217.jpg,Vascular lesion,train,653,train,600,450,80f65eb891df2c0b066a08d94b940eeb
+data/Split_smol/train/Vascular lesion/ISIC_0031270.jpg,Vascular lesion,train,806,train,600,450,9053db8014545ff1ba0d8703230e24aa
+data/Split_smol/train/Vascular lesion/ISIC_0031276.jpg,Vascular lesion,train,654,train,600,450,ed6e33bcad9deb44f23ad0750d860f15
+data/Split_smol/train/Vascular lesion/ISIC_0031346.jpg,Vascular lesion,train,655,train,600,450,ded7acfa5e607df62d82dd36716e311a
+data/Split_smol/train/Vascular lesion/ISIC_0031648.jpg,Vascular lesion,train,656,train,600,450,2ed95d553d767bd942422cd638561ab2
+data/Split_smol/train/Vascular lesion/ISIC_0031706.jpg,Vascular lesion,train,657,train,600,450,614eaeb73492b6bc8ac862195cf0274a
+data/Split_smol/train/Vascular lesion/ISIC_0031719.jpg,Vascular lesion,train,658,train,600,450,b6be314884687e57d90b5d6138126a42
+data/Split_smol/train/Vascular lesion/ISIC_0031759.jpg,Vascular lesion,train,659,train,600,450,cc54463ed0d69579c3a6b2b24314ac8b
+data/Split_smol/train/Vascular lesion/ISIC_0031901.jpg,Vascular lesion,val,660,train,600,450,18eaa532ba0ca45bcd2122f93786c6ea
+data/Split_smol/train/Vascular lesion/ISIC_0031950.jpg,Vascular lesion,train,661,train,600,450,25d90a4454e7af5abd6fca2788a83e7a
+data/Split_smol/train/Vascular lesion/ISIC_0031955.jpg,Vascular lesion,train,662,train,600,450,4692bed2f7298f33d94dc1f818ec57fd
+data/Split_smol/train/Vascular lesion/ISIC_0031996.jpg,Vascular lesion,test,663,train,600,450,c4395eb119f7bfb2fe7b7be4b75f3b1f
+data/Split_smol/val/Actinic keratosis/ISIC_0025803.jpg,Actinic keratosis,train,664,val,600,450,cfe6a667733f27608757ec66c15a0af3
+data/Split_smol/val/Actinic keratosis/ISIC_0025825.jpg,Actinic keratosis,train,665,val,600,450,e725c4e995d0249a30219c71ece925dd
+data/Split_smol/val/Actinic keratosis/ISIC_0026040.jpg,Actinic keratosis,test,666,val,600,450,9382ae66d06d4bd09a180e2f1d52b60e
+data/Split_smol/val/Actinic keratosis/ISIC_0026194.jpg,Actinic keratosis,train,667,val,600,450,2466a562b6af415fe070ac131f18b416
+data/Split_smol/val/Actinic keratosis/ISIC_0026212.jpg,Actinic keratosis,train,668,val,600,450,f601b545295ae1b1495cc920bf757fcc
+data/Split_smol/val/Actinic keratosis/ISIC_0026468.jpg,Actinic keratosis,train,669,val,600,450,047ff4944e9282fdda1215aaecdb0b87
+data/Split_smol/val/Actinic keratosis/ISIC_0026650.jpg,Actinic keratosis,train,670,val,600,450,367f9eb803bf76b437f8412d1f53ee31
+data/Split_smol/val/Actinic keratosis/ISIC_0026984.jpg,Actinic keratosis,val,671,val,600,450,5cfb8921bf0f26de96010240ffacc1f1
+data/Split_smol/val/Actinic keratosis/ISIC_0027452.jpg,Actinic keratosis,test,672,val,600,450,3d92c9d51951fe253b4995df772db4fb
+data/Split_smol/val/Actinic keratosis/ISIC_0027580.jpg,Actinic keratosis,test,673,val,600,450,09f54cb0340c81b10966c6cc46f8689f
+data/Split_smol/val/Actinic keratosis/ISIC_0027802.jpg,Actinic keratosis,train,674,val,600,450,c73468e9a21fe39feb01897e05e9919f
+data/Split_smol/val/Actinic keratosis/ISIC_0027896.jpg,Actinic keratosis,train,675,val,600,450,6fb0f1a2460660d2d8b363e7711617e7
+data/Split_smol/val/Actinic keratosis/ISIC_0028820.jpg,Actinic keratosis,test,676,val,600,450,27de4161930103c16e17fa3ef5f77148
+data/Split_smol/val/Actinic keratosis/ISIC_0029025.jpg,Actinic keratosis,train,677,val,600,450,70c9901bb417fd1c0a7af53916bedc49
+data/Split_smol/val/Actinic keratosis/ISIC_0029210.jpg,Actinic keratosis,train,678,val,600,450,038ae66ffd27c94fe074f777ff592c4b
+data/Split_smol/val/Actinic keratosis/ISIC_0029781.jpg,Actinic keratosis,train,679,val,600,450,521dd88e33e262e9bf175940436682f5
+data/Split_smol/val/Actinic keratosis/ISIC_0029915.jpg,Actinic keratosis,train,680,val,600,450,4dc9103abda51d321eb593e7f4d2a90b
+data/Split_smol/val/Actinic keratosis/ISIC_0030036.jpg,Actinic keratosis,test,681,val,600,450,716f812008461208fa593ad28ead8d00
+data/Split_smol/val/Actinic keratosis/ISIC_0030143.jpg,Actinic keratosis,val,682,val,600,450,3c56cd692bfccb6a9e130f4864e0ed71
+data/Split_smol/val/Actinic keratosis/ISIC_0030242.jpg,Actinic keratosis,val,683,val,600,450,b2eb76bbdac2aaa4232a9246679f60aa
+data/Split_smol/val/Benign keratosis/ISIC_0014603_downsampled.jpg,Benign keratosis,val,684,val,1024,764,968330bd51bf7445ce1fd0596b5438bd
+data/Split_smol/val/Benign keratosis/ISIC_0014605_downsampled.jpg,Benign keratosis,train,685,val,1024,764,8664f936ace0adc70417cb3de7e0d0c4
+data/Split_smol/val/Benign keratosis/ISIC_0014609_downsampled.jpg,Benign keratosis,train,686,val,1024,764,34c958a20dad84b50b2b6be4c2e14eb6
+data/Split_smol/val/Benign keratosis/ISIC_0014613_downsampled.jpg,Benign keratosis,train,687,val,1024,764,b29528491b34e4952f2116ab50fcbe97
+data/Split_smol/val/Benign keratosis/ISIC_0014617_downsampled.jpg,Benign keratosis,val,688,val,1024,764,a6f41a3a21c23ad96d43d5c3cb7f82eb
+data/Split_smol/val/Benign keratosis/ISIC_0014619_downsampled.jpg,Benign keratosis,train,689,val,1024,764,f781796a9b4b15200697611ab81634b6
+data/Split_smol/val/Benign keratosis/ISIC_0014621_downsampled.jpg,Benign keratosis,train,690,val,1024,764,f2eea81d82402039365c00ce80cea73f
+data/Split_smol/val/Benign keratosis/ISIC_0014622_downsampled.jpg,Benign keratosis,val,691,val,1024,764,a5251a2be4da1eaf9328fb41ec3fbc31
+data/Split_smol/val/Benign keratosis/ISIC_0014627_downsampled.jpg,Benign keratosis,test,692,val,1024,764,57edf6985d166b36f055ad18f94e447a
+data/Split_smol/val/Benign keratosis/ISIC_0014633_downsampled.jpg,Benign keratosis,train,693,val,1024,764,3d1ca7b84ce1b8b17186f6aaa693ed36
+data/Split_smol/val/Benign keratosis/ISIC_0014641_downsampled.jpg,Benign keratosis,train,694,val,1024,764,237b0c08eba38f88b818272982c65d31
+data/Split_smol/val/Benign keratosis/ISIC_0014649_downsampled.jpg,Benign keratosis,train,695,val,1024,764,024fe0e5b6be0f38607f20e0decae68b
+data/Split_smol/val/Benign keratosis/ISIC_0014651_downsampled.jpg,Benign keratosis,train,696,val,1024,764,29d98cd39199831453f4c0cbae3fb9bd
+data/Split_smol/val/Benign keratosis/ISIC_0014653_downsampled.jpg,Benign keratosis,train,697,val,1024,764,355da3344d26c24fc070ca3e01a7707c
+data/Split_smol/val/Benign keratosis/ISIC_0015038_downsampled.jpg,Benign keratosis,val,698,val,1024,679,6f85d2b9d4000079a178948e66eac3f9
+data/Split_smol/val/Benign keratosis/ISIC_0015108_downsampled.jpg,Benign keratosis,val,699,val,1024,681,90d5ac9ced07ab528b1882da3ced3775
+data/Split_smol/val/Benign keratosis/ISIC_0015170_downsampled.jpg,Benign keratosis,train,700,val,1024,679,6b2e2e8c1045c5cfe78bf848835cc7f8
+data/Split_smol/val/Benign keratosis/ISIC_0015220_downsampled.jpg,Benign keratosis,train,701,val,1024,680,9cdda274e73d7343517807c26818d619
+data/Split_smol/val/Benign keratosis/ISIC_0015233_downsampled.jpg,Benign keratosis,train,702,val,1024,678,c7c5c106a60b334896bf98de31b33118
+data/Split_smol/val/Benign keratosis/ISIC_0015260_downsampled.jpg,Benign keratosis,train,703,val,1024,677,56003c0abc493a78ae556c1bed0fefbc
+data/Split_smol/val/Dermatofibroma/ISIC_0024330.jpg,Dermatofibroma,val,704,val,600,450,45d96ee9777bae1485f30e190e97ce42
+data/Split_smol/val/Dermatofibroma/ISIC_0024973.jpg,Dermatofibroma,test,705,val,600,450,acb8da9c9e1e9651c732a040331333ed
+data/Split_smol/val/Dermatofibroma/ISIC_0024994.jpg,Dermatofibroma,train,706,val,600,450,d309e66a54c7ecc73a7aa2f9620ac8e5
+data/Split_smol/val/Dermatofibroma/ISIC_0025154.jpg,Dermatofibroma,train,707,val,600,450,362c400a36c65ff964f4acec18bd4818
+data/Split_smol/val/Dermatofibroma/ISIC_0026254.jpg,Dermatofibroma,val,708,val,600,450,4647282a31fa377b4586fef0895295ff
+data/Split_smol/val/Dermatofibroma/ISIC_0026313.jpg,Dermatofibroma,train,709,val,600,450,13088b986a7e35b45b948261a0e18c7b
+data/Split_smol/val/Dermatofibroma/ISIC_0026473.jpg,Dermatofibroma,train,710,val,600,450,ef9a8d8cb406cba02c148ecd9e18aef1
+data/Split_smol/val/Dermatofibroma/ISIC_0026789.jpg,Dermatofibroma,train,710,val,600,450,42146486cbab3b73a3a092b19cb11edf
+data/Split_smol/val/Dermatofibroma/ISIC_0027216.jpg,Dermatofibroma,train,711,val,600,450,5cf3bd1e6f0d63cf39d4a45693a7f1af
+data/Split_smol/val/Dermatofibroma/ISIC_0027626.jpg,Dermatofibroma,train,712,val,600,450,8d193b62609f8f19b04704e76dd73a80
+data/Split_smol/val/Dermatofibroma/ISIC_0027648.jpg,Dermatofibroma,train,713,val,600,450,414653e384e8392e6163be628fe3916b
+data/Split_smol/val/Dermatofibroma/ISIC_0029039.jpg,Dermatofibroma,val,714,val,600,450,8e174f3f5c9c9333bfef838d0662ddc1
+data/Split_smol/val/Dermatofibroma/ISIC_0029297.jpg,Dermatofibroma,test,715,val,600,450,f4dd6a151699ec49fa1b740a66f30fa3
+data/Split_smol/val/Dermatofibroma/ISIC_0029578.jpg,Dermatofibroma,train,716,val,600,450,4a6618c2d0cdeede05040469471fd154
+data/Split_smol/val/Dermatofibroma/ISIC_0029760.jpg,Dermatofibroma,test,720,val,600,450,32f4be56428168ae4f7ea9c962fdb535
+data/Split_smol/val/Dermatofibroma/ISIC_0029824.jpg,Dermatofibroma,train,717,val,600,450,afafe531a429481d609b2a95edac79de
+data/Split_smol/val/Dermatofibroma/ISIC_0029967.jpg,Dermatofibroma,train,718,val,600,450,c5d35edb6d6999e08862c09be3d47033
+data/Split_smol/val/Dermatofibroma/ISIC_0030442.jpg,Dermatofibroma,val,719,val,600,450,1735a33ffe43fb49eed39925f8b0bbab
+data/Split_smol/val/Dermatofibroma/ISIC_0030555.jpg,Dermatofibroma,test,720,val,600,450,829517b72bfe5c3f87c93196ca202fd6
+data/Split_smol/val/Dermatofibroma/ISIC_0031443.jpg,Dermatofibroma,train,721,val,600,450,d6707468596de3c2a6f5ae19b6b59e90
+data/Split_smol/val/Melanocytic nevus/ISIC_0000001.jpg,Melanocytic nevus,val,722,val,1022,767,5dae68ba22f9442e0ea72aa7657c76b2
+data/Split_smol/val/Melanocytic nevus/ISIC_0000015.jpg,Melanocytic nevus,train,723,val,1022,767,2dd4e520499a2cbcd7f632a6558089cd
+data/Split_smol/val/Melanocytic nevus/ISIC_0000016.jpg,Melanocytic nevus,train,724,val,1022,767,bfbbe4795fe35f04bf007fa2245f9d27
+data/Split_smol/val/Melanocytic nevus/ISIC_0000017_downsampled.jpg,Melanocytic nevus,train,725,val,1024,768,881c475dc5396985210cc9dc452c9b97
+data/Split_smol/val/Melanocytic nevus/ISIC_0000019_downsampled.jpg,Melanocytic nevus,train,726,val,1024,768,bf55a7353149cd1be60fc98fb9cccb08
+data/Split_smol/val/Melanocytic nevus/ISIC_0000020_downsampled.jpg,Melanocytic nevus,train,727,val,1024,768,4d456f839bc04aaf3c433ecbef937077
+data/Split_smol/val/Melanocytic nevus/ISIC_0000025_downsampled.jpg,Melanocytic nevus,train,728,val,1024,768,ce2cfe091efca9af199d09132b2c0f70
+data/Split_smol/val/Melanocytic nevus/ISIC_0000032_downsampled.jpg,Melanocytic nevus,train,729,val,1024,768,e237dc95c5e3b46908d32c0052311e7c
+data/Split_smol/val/Melanocytic nevus/ISIC_0000034_downsampled.jpg,Melanocytic nevus,train,730,val,1024,768,a2e517afe9d0e653307cee7fa4a582bb
+data/Split_smol/val/Melanocytic nevus/ISIC_0000038_downsampled.jpg,Melanocytic nevus,train,731,val,1024,768,e238448158a4bd7f56d2461501ba7eab
+data/Split_smol/val/Melanocytic nevus/ISIC_0000045_downsampled.jpg,Melanocytic nevus,val,732,val,1024,768,eaca36c41f68f5a40663b3c25075cb6d
+data/Split_smol/val/Melanocytic nevus/ISIC_0000057_downsampled.jpg,Melanocytic nevus,train,733,val,1024,768,dd3b224c52afd6c7e2010a3145af5e98
+data/Split_smol/val/Melanocytic nevus/ISIC_0000058_downsampled.jpg,Melanocytic nevus,train,734,val,1024,768,f0505334c960bda388b44e5ff8404b89
+data/Split_smol/val/Melanocytic nevus/ISIC_0000062_downsampled.jpg,Melanocytic nevus,test,735,val,1024,768,d73dedfbdd582e30f773c8eb3fcdbcca
+data/Split_smol/val/Melanocytic nevus/ISIC_0000065_downsampled.jpg,Melanocytic nevus,train,736,val,1024,768,cfe37446f40abb5e55a64a23c4caeb97
+data/Split_smol/val/Melanocytic nevus/ISIC_0000071.jpg,Melanocytic nevus,test,737,val,1022,767,3969e66d87d9b5b1c6a55ad8db6f0bbd
+data/Split_smol/val/Melanocytic nevus/ISIC_0000075.jpg,Melanocytic nevus,train,738,val,1022,767,d926a1c19870b3584f1bfc2a33307d1b
+data/Split_smol/val/Melanocytic nevus/ISIC_0000093_downsampled.jpg,Melanocytic nevus,val,739,val,1024,768,4ee2ef176a500b5690881790ed9dad4d
+data/Split_smol/val/Melanocytic nevus/ISIC_0000097_downsampled.jpg,Melanocytic nevus,train,740,val,1024,768,9f66e42c87111f1a5390bae3ba41d702
+data/Split_smol/val/Melanocytic nevus/ISIC_0000101_downsampled.jpg,Melanocytic nevus,train,741,val,1024,768,f42d1b88be74023a3d9ee80bc6f8de18
+data/Split_smol/val/Melanoma/ISIC_0000166.jpg,Melanoma,train,742,val,722,542,8eb5e5cde2ed11aca913278e0460035e
+data/Split_smol/val/Melanoma/ISIC_0000172.jpg,Melanoma,train,743,val,962,674,9a472229726d978da6cf178d0db9035d
+data/Split_smol/val/Melanoma/ISIC_0000175.jpg,Melanoma,train,744,val,966,638,e2d8e59b951ad4d788055cbafb2114fa
+data/Split_smol/val/Melanoma/ISIC_0000298.jpg,Melanoma,train,745,val,767,576,12a22fbcdca85eccf3f23def3189964a
+data/Split_smol/val/Melanoma/ISIC_0000313.jpg,Melanoma,val,746,val,767,576,cc56f81136f5db575c334fb0654abb1a
+data/Split_smol/val/Melanoma/ISIC_0000469.jpg,Melanoma,train,747,val,919,802,275cd9d966bc6264248b068e1b1531ae
+data/Split_smol/val/Melanoma/ISIC_0000550.jpg,Melanoma,train,748,val,824,719,8a39ad4d63e0a3988a4283f96befd9d3
+data/Split_smol/val/Melanoma/ISIC_0000554.jpg,Melanoma,train,749,val,824,719,1bbc2df6341ac0de86614a0b223e027c
+data/Split_smol/val/Melanoma/ISIC_0001100_downsampled.jpg,Melanoma,train,750,val,1024,768,3701af2a568b6d56a2dc7d2edeef39b4
+data/Split_smol/val/Melanoma/ISIC_0009868.jpg,Melanoma,val,751,val,1024,768,5fe3dfe2ab78ec2e1e5fe9aa2e55ae64
+data/Split_smol/val/Melanoma/ISIC_0009897.jpg,Melanoma,test,752,val,1024,768,1d79ac5e7678f0a02d328da45cf685e5
+data/Split_smol/val/Melanoma/ISIC_0009910.jpg,Melanoma,train,753,val,1024,768,84bbda29eee49e161e8c3594e433e1a4
+data/Split_smol/val/Melanoma/ISIC_0009918.jpg,Melanoma,test,754,val,1024,768,7737dbe01d82cfd13d8fa4784885b089
+data/Split_smol/val/Melanoma/ISIC_0010054.jpg,Melanoma,val,755,val,1024,768,0528fee954ba2a56d4b6e9fad1fc4a07
+data/Split_smol/val/Melanoma/ISIC_0010067.jpg,Melanoma,train,756,val,1024,768,ab9ab8521376cd8072f93f17a3a42de3
+data/Split_smol/val/Melanoma/ISIC_0010231.jpg,Melanoma,train,757,val,1024,768,073f3be3db8475d5cd6cbdb5452e374e
+data/Split_smol/val/Melanoma/ISIC_0010240.jpg,Melanoma,test,758,val,1024,768,a638df86e1e9e53b59f17e829d632c7e
+data/Split_smol/val/Melanoma/ISIC_0011112.jpg,Melanoma,val,759,val,1024,768,8aa156f49b0109f86cef14b2bf6986a8
+data/Split_smol/val/Melanoma/ISIC_0011130.jpg,Melanoma,train,760,val,1024,768,b9c6c559dd4a2f793a40e66b8d7efcda
+data/Split_smol/val/Melanoma/ISIC_0011135.jpg,Melanoma,test,761,val,1024,768,0d581a5cb17187e2e92a5ca0b6bf3b7e
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0024450.jpg,Squamous cell carcinoma,train,762,val,600,450,d68972def3ae35c2412f3962954fc03a
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0024843.jpg,Squamous cell carcinoma,train,763,val,600,450,0c686e30e6ab4a51b58d73994d34b465
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0024923.jpg,Squamous cell carcinoma,train,764,val,600,450,7aed94e4a657767bf34974a27b0220f3
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0024946.jpg,Squamous cell carcinoma,train,765,val,600,450,6d6e3c6bb237f2c1be323933093f3257
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0025029.jpg,Squamous cell carcinoma,train,766,val,600,450,378be1615e54d8ec4b2dbbd2a5336ae1
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0025196.jpg,Squamous cell carcinoma,train,767,val,600,450,94d546436225b3d97f3595b48db26b25
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0025247.jpg,Squamous cell carcinoma,train,768,val,600,450,608bbf8b1290240907d94fe4f1571d67
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0025712.jpg,Squamous cell carcinoma,train,769,val,600,450,9687ab4a947b94c43b1e7d853729fa1f
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0025948.jpg,Squamous cell carcinoma,train,770,val,600,450,f2e543394a40ad3ccfa34035f900baee
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0026132.jpg,Squamous cell carcinoma,train,771,val,600,450,3729cef904df72e11a99f14715a15c73
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0026178.jpg,Squamous cell carcinoma,train,772,val,600,450,6f39f0edd83266e8234a87c8b459d592
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0026206.jpg,Squamous cell carcinoma,train,777,val,600,450,526b0ae16ead6fb9421f24726dc431c6
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0026327.jpg,Squamous cell carcinoma,test,773,val,600,450,d0349235a3b1412d0eb1ceb6978fb5ab
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0026362.jpg,Squamous cell carcinoma,train,774,val,600,450,06101cbcbdb48261569a4c9d0f9c0785
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0026522.jpg,Squamous cell carcinoma,val,775,val,600,450,f3b2138ef1a40fda1ebc9bf1f263cb45
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0026981.jpg,Squamous cell carcinoma,train,776,val,600,450,7e4c4f47b3599619d9b2d1ef377f1373
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0027303.jpg,Squamous cell carcinoma,train,777,val,600,450,21904ae6bd438d8bab9ffa8b34a78800
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0027708.jpg,Squamous cell carcinoma,train,778,val,600,450,a230d150b7405b82f50bf7ba1a4ee687
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0027753.jpg,Squamous cell carcinoma,val,779,val,600,450,164a1d5ea0a0011f80c33af2e3d5dedc
+data/Split_smol/val/Squamous cell carcinoma/ISIC_0027795.jpg,Squamous cell carcinoma,test,780,val,600,450,541c4b2f0ae15ba8862f5597beb5a894
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_B9780702044496000291_f029-001-9780702044496-1.jpg,Tinea Ringworm Candidiasis,test,781,val,123,111,3fcface1af4dae9b52025ebe3ad9d016
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_Cv.png,Tinea Ringworm Candidiasis,train,782,val,193,139,3e80a318b4207fc825f4f62a2eb1d99f
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_Fixed-Drug-Eruption_cdp-2013112112250982.jpg,Tinea Ringworm Candidiasis,train,783,val,393,262,c6ee03add7ce9b3ba571e3487d90a3bc
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_cs-Misdiagnosis-Cutaneous-Fungal-Infections-RM-63651.jpg,Tinea Ringworm Candidiasis,train,784,val,600,400,a02aefb565b2cb2d5c739e058847a2af
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_f017-012-9780323244756-1.jpg,Tinea Ringworm Candidiasis,train,785,val,92,197,7786ea1167686af32381665a10aad690
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_f017-012-9780323244756.jpg,Tinea Ringworm Candidiasis,train,786,val,183,161,c1c912a535bc9db47cd04a5f9d515873
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_jock-itch-1024x683.jpeg,Tinea Ringworm Candidiasis,train,787,val,840,575,7c3bc54456ae1286450a9ae3ab1e9f48
+data/Split_smol/val/Tinea Ringworm Candidiasis/aug_0_jot96pzvsem71.jpg,Tinea Ringworm Candidiasis,train,788,val,542,475,c92f2b2af717e7042f5f125dd68f1b3f
+data/Split_smol/val/Vascular lesion/ISIC_0024375.jpg,Vascular lesion,train,789,val,600,450,96b8d88828b81ff030f6ad371f0c0a73
+data/Split_smol/val/Vascular lesion/ISIC_0024706.jpg,Vascular lesion,train,790,val,600,450,424dc7f8a20a745c9b07d8eb9c343bce
+data/Split_smol/val/Vascular lesion/ISIC_0024747.jpg,Vascular lesion,train,791,val,600,450,4a134c1a7df1c906f689f2edf96df461
+data/Split_smol/val/Vascular lesion/ISIC_0024867.jpg,Vascular lesion,train,792,val,600,450,704351cad4bc844844dd3a0f495c9446
+data/Split_smol/val/Vascular lesion/ISIC_0025628.jpg,Vascular lesion,val,793,val,600,450,1caf39a04d20ea784ac71b53373ad547
+data/Split_smol/val/Vascular lesion/ISIC_0025677.jpg,Vascular lesion,train,794,val,600,450,7cb37c4fa6ee4e9f6f33db85cc6de5b0
+data/Split_smol/val/Vascular lesion/ISIC_0025807.jpg,Vascular lesion,test,795,val,600,450,0c87b20c6f5d38a85a178680a31af4e4
+data/Split_smol/val/Vascular lesion/ISIC_0026713.jpg,Vascular lesion,test,796,val,600,450,dec415e94115781ccdeb3e55aae71c55
+data/Split_smol/val/Vascular lesion/ISIC_0026876.jpg,Vascular lesion,train,797,val,600,450,442c263f8b5bae61f301de7b4cfc0a05
+data/Split_smol/val/Vascular lesion/ISIC_0027983.jpg,Vascular lesion,train,798,val,600,450,4ae94b7501b02ac909cebd7034a44c2c
+data/Split_smol/val/Vascular lesion/ISIC_0028146.jpg,Vascular lesion,train,799,val,600,450,33e17b4c90dc23a6b54a2ac3dba0cc6e
+data/Split_smol/val/Vascular lesion/ISIC_0028163.jpg,Vascular lesion,val,800,val,600,450,7638083ed5c4dc11424f322fa5d2b815
+data/Split_smol/val/Vascular lesion/ISIC_0028406.jpg,Vascular lesion,val,801,val,600,450,22f4e7a19f4886ed8312fafcf3e047a2
+data/Split_smol/val/Vascular lesion/ISIC_0028714.jpg,Vascular lesion,train,802,val,600,450,3d07c1eaeb89acb10920760da4c11fd0
+data/Split_smol/val/Vascular lesion/ISIC_0029608.jpg,Vascular lesion,train,803,val,600,450,fe2f365df04d150d4119f6e2b72dc30b
+data/Split_smol/val/Vascular lesion/ISIC_0029742.jpg,Vascular lesion,train,804,val,600,450,526119c07df9e3c0367770340900cea2
+data/Split_smol/val/Vascular lesion/ISIC_0031103.jpg,Vascular lesion,train,805,val,600,450,8f8dd7cb992e913602a0cba0cb543eaa
+data/Split_smol/val/Vascular lesion/ISIC_0031197.jpg,Vascular lesion,train,806,val,600,450,65d5741f02c041f9e0cb2e72d3b9bbe9
+data/Split_smol/val/Vascular lesion/ISIC_0032545.jpg,Vascular lesion,val,807,val,600,450,fd42ea0e207b3b2038399caac4bb9175
+data/Split_smol/val/Vascular lesion/ISIC_0033991.jpg,Vascular lesion,test,808,val,600,450,d2cc80ed03e3b43f84853cb1a17b513d

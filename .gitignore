@@ -8,3 +8,7 @@ env/
 res/
 runs/
 mlruns/
+
+# TP CNN
+models/
+logs/chain.*

@@ -1,0 +1,7 @@
+path_a,path_b,nota
+train/Benign keratosis/ISIC_0014574_downsampled.jpg,train/Benign keratosis/ISIC_0014575_downsampled.jpg,misma lesión con otro encuadre (SIFT no encuentra keypoints: imagen muy lisa)
+train/Dermatofibroma/ISIC_0028346.jpg,train/Dermatofibroma/ISIC_0031344.jpg,misma foto con otro balance de color
+train/Dermatofibroma/ISIC_0029130.jpg,train/Dermatofibroma/ISIC_0031799.jpg,misma lesión con otra toma
+train/Actinic keratosis/ISIC_0024763.jpg,train/Actinic keratosis/ISIC_0031228.jpg,misma lesión con otro color/desplazamiento
+train/Dermatofibroma/ISIC_0029248.jpg,val/Dermatofibroma/ISIC_0030442.jpg,misma lesión (mismos pelos) con leve desplazamiento
+val/Dermatofibroma/ISIC_0026473.jpg,val/Dermatofibroma/ISIC_0026789.jpg,misma lesión con otra toma

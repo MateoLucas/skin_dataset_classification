@@ -1,0 +1,11 @@
+label,train,val,test,total
+Actinic keratosis,71,15,14,100
+Atopic Dermatitis,56,12,12,80
+Benign keratosis,71,14,15,100
+Dermatofibroma,72,14,14,100
+Melanocytic nevus,71,15,14,100
+Melanoma,72,14,14,100
+Squamous cell carcinoma,72,14,14,100
+Tinea Ringworm Candidiasis,45,9,9,63
+Vascular lesion,71,14,15,100
+TOTAL,601,121,121,843
